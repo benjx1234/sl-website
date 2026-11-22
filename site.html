@@ -1,4 +1,4 @@
-<!-- Spotlight Locally website, redesign v31, 11-18-2026. Same look as landing page v4. Paste this whole block into one GHL custom HTML / code element. It carries its own CSS, including the full-width page shell, so the old #sl-full stylesheet is not needed. Everything is scoped under #slsite. -->
+<!-- Spotlight Locally website, redesign v32, 11-20-2026. Adds the best of the Pacific Coast 21-day case study. Same look as landing page v4. Paste this whole block into one GHL custom HTML / code element. It carries its own CSS, including the full-width page shell, so the old #sl-full stylesheet is not needed. Everything is scoped under #slsite. -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
@@ -411,6 +411,43 @@
   #slsite .sl-rrow .sl-who img { max-height: 60px; max-width: 170px; margin-bottom: 12px; }
   #slsite .sl-rrow .sl-who img.sl-trj { width: 160px; height: 102px; max-height: none; max-width: none; object-fit: cover; object-position: 50% 52%; }
   @media (max-width: 640px) { #slsite .sl-rrow .sl-who img.sl-trj { width: 140px; height: 90px; } }
+  /* v32: blocks carried over from the Pacific Coast case study */
+  #slsite .sl-roi { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 28px; border-top: 2px solid var(--navy); padding-top: 22px; margin-top: 30px; }
+  #slsite .sl-roi .sl-n { font-family: var(--cond); font-weight: 700; font-size: 46px; line-height: 0.95; }
+  #slsite .sl-roi .sl-l { font-size: 18px; color: var(--slate); line-height: 1.35; margin-top: 6px; }
+  #slsite .sl-stackg { display: grid; grid-template-columns: 1fr 1fr; gap: 0; border: 1px solid var(--line); }
+  #slsite .sl-stackg > div { padding: 26px 30px 24px; border-top: 1px solid var(--line); }
+  #slsite .sl-stackg > div:nth-child(-n+2) { border-top: 0; }
+  #slsite .sl-stackg > div:nth-child(odd) { border-right: 1px solid var(--line); }
+  #slsite .sl-stackg h3 { font-family: var(--cond); font-weight: 700; font-size: 30px; line-height: 1; margin-bottom: 10px; }
+  #slsite .sl-stackg li { position: relative; padding: 9px 0 9px 30px; border-top: 1px solid var(--line); font-size: 19px; line-height: 1.4; }
+  #slsite .sl-stackg li::before { content: "\2713"; position: absolute; left: 2px; top: 9px; color: #c98a00; font-weight: 700; font-size: 19px; }
+  #slsite .sl-stackg > div.sl-dark { background: var(--navy); color: #fff; }
+  #slsite .sl-stackg > div.sl-dark li { border-top-color: #3d4a6b; }
+  #slsite .sl-stackg > div.sl-dark li::before { color: var(--gold); }
+  #slsite .sl-faqs details { border-top: 1px solid var(--line); }
+  #slsite .sl-faqs details:first-child { border-top: 2px solid var(--navy); }
+  #slsite .sl-faqs details:last-child { border-bottom: 1px solid var(--line); }
+  #slsite .sl-faqs summary { cursor: pointer; list-style: none; position: relative; padding: 20px 44px 20px 0; font-weight: 700; font-size: 22px; line-height: 1.3; }
+  #slsite .sl-faqs summary::-webkit-details-marker { display: none; }
+  #slsite .sl-faqs summary::after { content: "+"; position: absolute; right: 6px; top: 14px; font-family: var(--cond); font-size: 34px; color: #c98a00; }
+  #slsite .sl-faqs details[open] summary::after { content: "\2212"; }
+  #slsite .sl-faqs summary:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+  #slsite .sl-faqs details p { padding: 0 0 22px; color: var(--slate); max-width: 62ch; }
+  @media (max-width: 640px) {
+    #slsite .sl-roi { grid-template-columns: 1fr; gap: 18px; }
+    #slsite .sl-stackg { grid-template-columns: 1fr; }
+    #slsite .sl-stackg > div { border-right: 0 !important; padding: 22px 20px; }
+    #slsite .sl-stackg > div:nth-child(2) { border-top: 1px solid var(--line); }
+    #slsite .sl-faqs summary { font-size: 20px; }
+  }
+  #slsite .sl-blk .sl-roi + p.sl-fine { margin-top: 22px; }
+
+  /* v33: one JCS block, stats live in the navy band */
+  #slsite .sl-hero { background: var(--navy); padding-bottom: 40px; }
+  #slsite .sl-case .sl-ticket { margin: 6px 0 28px; }
+  @media (max-width: 1100px) { #slsite .sl-hero { background: var(--navy); padding-bottom: 48px; } }
+  @media (max-width: 640px) { #slsite .sl-hero { padding-bottom: 36px; } #slsite .sl-case .sl-ticket { margin: 4px 0 20px; } }
 </style>
 
 <div id="slsite">
@@ -436,15 +473,6 @@
       <div class="sl-act">
         <a class="sl-btn" href="#book">Book a Call</a>
       </div>
-      <div class="sl-ticket">
-        <div>
-          <div class="sl-name">JCS Electrical</div>
-          <div class="sl-job">36 days</div>
-        </div>
-        <div><div class="sl-lab">leads</div><div class="sl-n">46</div></div>
-        <div><div class="sl-lab">estimates</div><div class="sl-n">6</div></div>
-        <div><div class="sl-lab">quoted</div><div class="sl-n">$113K</div></div>
-      </div>
     </div>
   </div>
   <div class="sl-in">
@@ -460,7 +488,15 @@
     <div class="sl-in">
       <div>
         <div class="sl-pre">Client result</div>
-        <h2>JCS Electrical: 46 leads, 6 estimates, $113K quoted in 36 days</h2>
+        <div class="sl-ticket">
+        <div>
+          <div class="sl-name">JCS Electrical</div>
+          <div class="sl-job">36 days</div>
+        </div>
+        <div><div class="sl-lab">leads</div><div class="sl-n">46</div></div>
+        <div><div class="sl-lab">estimates</div><div class="sl-n">6</div></div>
+        <div><div class="sl-lab">quoted</div><div class="sl-n">$113K</div></div>
+        </div>
         <p>In the nine months before we started, Justin had sold one whole-home generator install, about $20,000 a job. The ads ran only in their own service area. No owner on camera, no AI. One campaign, an ad that felt like a referral, and a page that qualified every lead before the phone rang.</p>
       </div>
       <figure>
@@ -472,8 +508,25 @@
 
   <div class="sl-in">
 
+    <!-- ============ NEWEST RESULT: PACIFIC COAST ============ -->
+    <div class="sl-blk sl-first" id="pcr">
+      <div>
+        <div class="sl-pre">Newest result: Pacific Coast Renovations</div>
+        <h2>15 video ads. 21 days. $17K cash collected.</h2>
+        <div class="sl-art"><svg viewBox="0 0 190 80" role="img" aria-label="Cash collected"><rect x="4" y="12" width="120" height="64" rx="6"/><circle class="g" cx="64" cy="44" r="18"/><path d="M18 26h12M98 62h12"/></svg></div>
+      </div>
+      <div>
+        <p>Pacific Coast Renovations, a kitchen and bath remodeler in Puyallup, ran bathroom video ads for three weeks. Our creators did all the filming. Nobody from the company went on camera or filmed new footage. The two biggest quotes came from homeowners who filled out the form in the first five days.</p>
+        <div class="sl-roi">
+          <div><div class="sl-n">10 leads</div><div class="sl-l">in 21 days</div></div>
+          <div><div class="sl-n">$54K+</div><div class="sl-l">in written quotes</div></div>
+          <div><div class="sl-n">Paid off</div><div class="sl-l">with the first job</div></div>
+        </div>
+      </div>
+    </div>
+
     <!-- ============ THREE TRADES ============ -->
-    <div class="sl-blk sl-first" id="results">
+    <div class="sl-blk" id="results">
       <div>
         <div class="sl-pre">Three trades, same system</div>
         <h2>It isn't one lucky client</h2>
@@ -500,24 +553,23 @@
             <div class="sl-rt">Concrete &amp; asphalt, Lynnwood</div>
           </div>
           <div><div class="sl-n">10</div><div class="sl-l">leads</div></div>
-          <div><div class="sl-n">5</div><div class="sl-l">estimates</div></div>
+          <div><div class="sl-n">8</div><div class="sl-l">estimates</div></div>
           <div><div class="sl-n">$64,525</div><div class="sl-l">quoted</div></div>
         </div>
-        <div class="sl-rnote">Half the leads turned into estimates.</div>
+        <div class="sl-rnote">8 of 10 leads turned into estimates.</div>
 
-        <!-- PCR result, client name withheld. Source: PCR_Case_Study_v10 and SL_Lead_Magnet_WA_Remodeler_Case_Study_v1 (11-17-2026). -->
         <div class="sl-rrow">
           <div class="sl-who">
-            <div class="sl-rc">Kitchen &amp; bath remodeler</div>
-            <div class="sl-rt">Remodeler, Pierce County</div>
+            <div class="sl-rc">Pacific Coast Renovations</div>
+            <div class="sl-rt">Kitchen &amp; bath remodeler, Puyallup</div>
           </div>
           <div><div class="sl-n">10</div><div class="sl-l">leads</div></div>
-          <div><div class="sl-n">$59,748</div><div class="sl-l">quoted</div></div>
+          <div><div class="sl-n">$54,748</div><div class="sl-l">in written quotes</div></div>
           <div><div class="sl-n">$17,143</div><div class="sl-l">job, cash collected</div></div>
         </div>
-        <div class="sl-rnote">Bathroom video ads. 21 days. Three bathroom jobs quoted, one full bathroom with cash collected.</div>
+        <div class="sl-rnote">Bathroom video ads. 21 days. One full bathroom signed and paid.</div>
 
-        <p class="sl-fine">Remodeler quotes: two are from the remodeler's written proposals, before tax. The third, about $5,000, is the figure its sales lead gave us. Results from individual campaigns. Yours will differ.</p>
+        <p class="sl-fine">Results from individual campaigns. Yours will differ.</p>
         <div class="sl-go2"><a class="sl-btn" href="#book">Book a Call</a><span>One company per trade per service area.</span></div>
       </div>
     </div>
@@ -579,7 +631,7 @@
       </ol>
       <div class="sl-get">
         <div class="sl-lab">The guarantee</div>
-        <div class="sl-big">10 leads inside 21 days, in writing.</div>
+        <div class="sl-big">10 leads in the 21 days after your ads launch, in writing.</div>
         <p>Money back for every lead we're short. A lead is a real name and phone number from someone in your service area who responded to the ad and filled out the form. Wrong numbers and out-of-area leads don't count toward your 10.</p>
       </div>
       </div>
@@ -595,34 +647,66 @@
       </div>
     </div>
 
-    <!-- ============ WHAT YOU DO ============ -->
-    <div class="sl-blk">
+    <!-- ============ EVERYTHING YOU GET ============ -->
+    <div class="sl-blk" id="get">
       <div>
-        <div class="sl-pre">What you do</div>
-        <h2>Show up to the estimate. Close the sale. Run the job.</h2>
-        <div class="sl-art"><svg viewBox="0 0 190 104" role="img" aria-label="An estimate on a clipboard"><rect x="4" y="14" width="78" height="86" rx="6"/><rect class="g" x="26" y="4" width="34" height="18" rx="4"/><path d="M20 44h46M20 60h46"/><path class="go" d="M22 78l8 8 14-16"/></svg></div>
+        <div class="sl-pre">The full system</div>
+        <h2>Everything you get</h2>
+        <p class="sl-lead">All of it done for you. Your part is showing up to the estimates.</p>
+        <div class="sl-art"><svg viewBox="0 0 190 104" role="img" aria-label="A checklist"><rect x="4" y="14" width="78" height="86" rx="6"/><rect class="g" x="26" y="4" width="34" height="18" rx="4"/><path d="M20 44h46M20 60h46"/><path class="go" d="M22 78l8 8 14-16"/></svg></div>
       </div>
-      <div class="sl-split">
-        <div class="sl-never">
-          <h3>What you never do</h3>
+      <div class="sl-stackg">
+        <div>
+          <h3>The offer system</h3>
           <ul>
-            <li>Appear on camera</li>
-            <li>Write a script or post anything</li>
-            <li>Touch the ad account</li>
-            <li>Chase a lead who went quiet</li>
-            <li>Share a lead with another shop</li>
-            <li>Wait weeks to see numbers</li>
+            <li>An offer built from what your own customers say in your reviews</li>
+            <li>A targeting plan for the job you want more of and your ZIP codes</li>
+            <li>A teardown of every competitor ad in your area, and where the gap is</li>
+            <li>Protected territory: one company per trade per area</li>
           </ul>
         </div>
-        <div class="sl-handle">
-          <h3>What we handle</h3>
+        <div class="sl-dark">
+          <h3>Videos, filmed for you</h3>
           <ul>
-            <li>Scripts from your real customers and reviews</li>
-            <li>Casting, filming, and editing with real creators, 15 videos in 21 days</li>
-            <li>The qualifying page, built and hosted by us</li>
-            <li>The ad account, the targeting, and the daily budget</li>
-            <li>Calling every lead within minutes and booking it on your calendar</li>
-            <li>Weekly numbers: leads, booked appointments, what's winning</li>
+            <li>Referral-style scripts you approve by text</li>
+            <li>Video ads filmed by our team of creators. No AI actors, no AI voices</li>
+            <li>Edited with your existing project photos. Nobody from your company on camera</li>
+            <li>Before-and-after image ads alongside the videos</li>
+            <li>New videos built off the winners every week</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Ads, managed for you</h3>
+          <ul>
+            <li>Facebook and Instagram campaign built, launched and managed by us</li>
+            <li>Runs under your page, only to homeowners in your ZIP codes</li>
+            <li>Business Manager set up with you. We never need your passwords</li>
+          </ul>
+        </div>
+        <div>
+          <h3>The lead system</h3>
+          <ul>
+            <li>A qualifying page that filters out renters and out-of-area homeowners</li>
+            <li>A text and email alert for every lead</li>
+            <li>CRM login, with every lead yours to export</li>
+            <li>Angi, Houzz and website leads routed into the same list</li>
+            <li>Booking calendar and a weekly report</li>
+          </ul>
+        </div>
+        <div>
+          <h3>The guarantee</h3>
+          <ul>
+            <li>10 exclusive, qualified leads in the 21 days after your ads launch, in writing</li>
+            <li>Money back for every lead we're short</li>
+            <li>Your leads go to you and no other contractor</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Day 21 and after</h3>
+          <ul>
+            <li>Results review with Ben: every lead and the plan from here</li>
+            <li>Optional: follow-up on every open quote until the homeowner says yes or no</li>
+            <li>Optional: past-customer offers and testimonial videos</li>
           </ul>
         </div>
       </div>
@@ -710,7 +794,7 @@
           <div>
             <div class="sl-pn">Giselle Loayza</div>
             <div class="sl-pr">Creative Director. Leads your filming.</div>
-            <p>Giselle manages our team of female creators, leads the filming of the videos, and brings relentlessly positive energy to every scene. Ads from her and her creator team have generated more than $237,000 in quoted work for home service businesses.</p>
+            <p>Giselle manages our team of female creators, leads the filming of the videos, and brings relentlessly positive energy to every scene. Ads from her and her creator team have generated more than $230,000 in quoted work for home service businesses.</p>
           </div>
         </div>
       </div>
@@ -755,6 +839,24 @@
           </div>
         </li>
       </ul>
+    </div>
+  </div>
+
+  <!-- ============ FAQ ============ -->
+  <div class="sl-in">
+    <div class="sl-blk" id="faq">
+      <div>
+        <div class="sl-pre">Questions</div>
+        <h2>What owners ask us</h2>
+      </div>
+      <div class="sl-faqs">
+        <details><summary>Do I have to film anything or go on camera?</summary><p>No. Our team of creators handles the filming, start to finish. Pacific Coast never went on camera or filmed new footage.</p></details>
+        <details><summary>Are the leads shared with other contractors?</summary><p>No. They come from your own ads and your own page. We work with one company per trade per area, and you pick your protected ZIP codes.</p></details>
+        <details><summary>What if you don't bring in 10 leads?</summary><p>It's guaranteed in writing: 10 leads in the 21 days after your ads launch, money back for every lead we're short. A lead is a real name and phone number from someone in your service area.</p></details>
+        <details><summary>How much of my time does it take?</summary><p>A kickoff call in setup week, then showing up to the estimates. We handle the videos, ads, page and lead alerts.</p></details>
+        <details><summary>What happens after the 21 days?</summary><p>No long-term contract. If you like the results, we keep going.</p></details>
+        <details><summary>What does it cost?</summary><p>It depends on the job and your area. We walk through it on the 30-minute call.</p></details>
+      </div>
     </div>
   </div>
 
