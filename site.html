@@ -1,4 +1,17 @@
-<!-- Spotlight Locally website, redesign v36, 11-25-2026. Pacific Coast quoted total updated to $59,748. Adds the best of the Pacific Coast 21-day case study. Same look as landing page v4. Paste this whole block into one GHL custom HTML / code element. It carries its own CSS, including the full-width page shell, so the old #sl-full stylesheet is not needed. Everything is scoped under #slsite. -->
+<!-- Spotlight Locally website, redesign v36 + v34 SEO, 12-14-2026. Pacific Coast quoted total $59,748; page title + meta description set by script, ProfessionalService schema, alt text on testimonial thumbnails. Adds the best of the Pacific Coast 21-day case study. Same look as landing page v4. Paste this whole block into one GHL custom HTML / code element. It carries its own CSS, including the full-width page shell, so the old #sl-full stylesheet is not needed. Everything is scoped under #slsite. -->
+<!-- v34 SEO: title, description, canonical, schema -->
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Spotlight Locally", "url": "https://spotlightlocally.com/", "logo": "https://assets.cdn.filesafe.space/ThhrZ9x7zKN4wDXIJi6X/media/6a9c8b8bff1a50b732266090.png", "image": "https://assets.cdn.filesafe.space/ThhrZ9x7zKN4wDXIJi6X/media/6a9c8b8bff1a50b732266090.png", "email": "hello@spotlightlocally.com", "description": "Referral-style video ads that bring contractors 10 exclusive, qualified leads in 21 days, guaranteed. We film, run the ads, call every lead and book it on your calendar.", "areaServed": {"@type": "State", "name": "Washington"}, "sameAs": ["https://www.youtube.com/@spotlightlocally"], "serviceType": "Video advertising and lead generation for home service contractors"}</script>
+<script>
+(function(){
+  document.title = "Video Ads for Home Service Contractors | Spotlight Locally";
+  function meta(attr, key, val){ var m=document.head.querySelector('meta['+attr+'="'+key+'"]'); if(!m){m=document.createElement('meta');m.setAttribute(attr,key);document.head.appendChild(m);} if(!m.getAttribute('content')) m.setAttribute('content',val); }
+  meta('name','description',"Referral-style video ads that bring contractors 10 exclusive, qualified leads in 21 days, guaranteed. We film, run the ads, call every lead and book it on your calendar.");
+  meta('property','og:title',"Video Ads for Home Service Contractors | Spotlight Locally");
+  meta('property','og:description',"Referral-style video ads that bring contractors 10 exclusive, qualified leads in 21 days, guaranteed. We film, run the ads, call every lead and book it on your calendar.");
+  if(!document.head.querySelector('link[rel="canonical"]')){var c=document.createElement('link');c.rel='canonical';c.href='https://spotlightlocally.com/';document.head.appendChild(c);}
+})();
+</script>
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
@@ -723,7 +736,7 @@
       <h2>Owners who took the leap</h2>
       <div class="sl-feat">
         <div class="sl-t sl-big" id="justin">
-          <div class="sl-frame"><button class="sl-ytp" type="button" data-id="ydTtkaTUVk4" data-title="Justin Orellana, JCS Electrical, Spotlight Locally testimonial" aria-label="Play video: Justin Orellana, JCS Electrical, Spotlight Locally testimonial"><img src="https://i.ytimg.com/vi/ydTtkaTUVk4/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"><span></span></button></div>
+          <div class="sl-frame"><button class="sl-ytp" type="button" data-id="ydTtkaTUVk4" data-title="Justin Orellana, JCS Electrical, Spotlight Locally testimonial" aria-label="Play video: Justin Orellana, JCS Electrical, Spotlight Locally testimonial"><img src="https://i.ytimg.com/vi/ydTtkaTUVk4/hqdefault.jpg" alt="Justin Orellana of JCS Electrical, video testimonial for Spotlight Locally" width="480" height="360" loading="lazy" decoding="async"><span></span></button></div>
           <div>
             <div class="sl-q">"I started working with Ben about 36 days ago. We've had 46 leads come in, booked six appointments for a total estimate of $72,000 in quotes that we send out."</div>
             <div class="sl-q2">"He knows exactly how to speak to your client. Really goes in depth on the psychology of the client, what they're looking for, pain points. I would highly recommend Ben to help you with all your marketing needs."</div>
@@ -737,7 +750,7 @@
       <div class="sl-tgrid">
 
         <div class="sl-t">
-          <div class="sl-frame"><button class="sl-ytp" type="button" data-id="k0zt7GbXZt4" data-title="Tony Trowbridge, Mindful Construction, Spotlight Locally testimonial" aria-label="Play video: Tony Trowbridge, Mindful Construction, Spotlight Locally testimonial"><img src="https://i.ytimg.com/vi/k0zt7GbXZt4/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"><span></span></button></div>
+          <div class="sl-frame"><button class="sl-ytp" type="button" data-id="k0zt7GbXZt4" data-title="Tony Trowbridge, Mindful Construction, Spotlight Locally testimonial" aria-label="Play video: Tony Trowbridge, Mindful Construction, Spotlight Locally testimonial"><img src="https://i.ytimg.com/vi/k0zt7GbXZt4/hqdefault.jpg" alt="Tony Trowbridge of Mindful Construction, video testimonial for Spotlight Locally" width="480" height="360" loading="lazy" decoding="async"><span></span></button></div>
           <div>
             <div class="sl-q">"Definitely. You made it really easy. We love the output. We love the finished product."</div>
             <div class="sl-q2">"Do it. It's a video age that we're in. If you're not doing it, your competition is and they're going to eat your lunch."</div>
@@ -747,7 +760,7 @@
         </div>
 
         <div class="sl-t">
-          <div class="sl-frame"><button class="sl-ytp" type="button" data-id="A-odVzUEkJg" data-title="Brannon, Odyssey Builders, Spotlight Locally testimonial" aria-label="Play video: Brannon, Odyssey Builders, Spotlight Locally testimonial"><img src="https://i.ytimg.com/vi/A-odVzUEkJg/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"><span></span></button></div>
+          <div class="sl-frame"><button class="sl-ytp" type="button" data-id="A-odVzUEkJg" data-title="Brannon, Odyssey Builders, Spotlight Locally testimonial" aria-label="Play video: Brannon, Odyssey Builders, Spotlight Locally testimonial"><img src="https://i.ytimg.com/vi/A-odVzUEkJg/hqdefault.jpg" alt="Brannon of Odyssey Builders, video testimonial for Spotlight Locally" width="480" height="360" loading="lazy" decoding="async"><span></span></button></div>
           <div>
             <div class="sl-q">"I would definitely recommend Spotlight Locally. You and your team understand what we're trying to do as entrepreneurs in our local community."</div>
             <div class="sl-q2">"I don't like to be in videos and it takes a lot more time than I feel like I have to give to it. The first finished video I thought was really good. Don't wait. Giselle and Ben make it easy."</div>
@@ -757,7 +770,7 @@
         </div>
 
         <div class="sl-t">
-          <div class="sl-frame"><button class="sl-ytp" type="button" data-id="iujcHzbCyUc" data-title="Jesus and Faviola, JD General Construction, Spotlight Locally testimonial" aria-label="Play video: Jesus and Faviola, JD General Construction, Spotlight Locally testimonial"><img src="https://i.ytimg.com/vi/iujcHzbCyUc/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"><span></span></button></div>
+          <div class="sl-frame"><button class="sl-ytp" type="button" data-id="iujcHzbCyUc" data-title="Jesus and Faviola, JD General Construction, Spotlight Locally testimonial" aria-label="Play video: Jesus and Faviola, JD General Construction, Spotlight Locally testimonial"><img src="https://i.ytimg.com/vi/iujcHzbCyUc/hqdefault.jpg" alt="Jesus and Faviola of JD General Construction, video testimonial for Spotlight Locally" width="480" height="360" loading="lazy" decoding="async"><span></span></button></div>
           <div>
             <div class="sl-q">"Once I saw the video I was like wow, I didn't know we can do that. It was amazing. 10 out of 10."</div>
             <div class="sl-q2">"I was super afraid to speak on camera and you make it so easy on us. It's having a lot of views, our video, on social media. You guys are great. Give it a try."</div>
