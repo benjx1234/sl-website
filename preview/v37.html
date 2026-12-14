@@ -1,0 +1,993 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow"><title>v37 preview</title></head><body style="margin:0">
+<!-- Spotlight Locally website, redesign v37, 12-14-2026. Adds the testimonial videos offer section (copy by Fable) and nav link. Base v36 + v34 SEO: Pacific Coast quoted total $59,748; page title + meta description set by script, ProfessionalService schema, alt text on testimonial thumbnails. Adds the best of the Pacific Coast 21-day case study. Same look as landing page v4. Paste this whole block into one GHL custom HTML / code element. It carries its own CSS, including the full-width page shell, so the old #sl-full stylesheet is not needed. Everything is scoped under #slsite. -->
+<!-- v34 SEO: title, description, canonical, schema -->
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Spotlight Locally", "url": "https://spotlightlocally.com/", "logo": "https://assets.cdn.filesafe.space/ThhrZ9x7zKN4wDXIJi6X/media/6a9c8b8bff1a50b732266090.png", "image": "https://assets.cdn.filesafe.space/ThhrZ9x7zKN4wDXIJi6X/media/6a9c8b8bff1a50b732266090.png", "email": "hello@spotlightlocally.com", "description": "Referral-style video ads that bring contractors 10 exclusive, qualified leads in 21 days, guaranteed. We film, run the ads, call every lead and book it on your calendar.", "areaServed": {"@type": "State", "name": "Washington"}, "sameAs": ["https://www.youtube.com/@spotlightlocally"], "serviceType": "Video advertising and lead generation for home service contractors"}</script>
+<script>
+(function(){
+  document.title = "Video Ads for Home Service Contractors | Spotlight Locally";
+  function meta(attr, key, val){ var m=document.head.querySelector('meta['+attr+'="'+key+'"]'); if(!m){m=document.createElement('meta');m.setAttribute(attr,key);document.head.appendChild(m);} if(!m.getAttribute('content')) m.setAttribute('content',val); }
+  meta('name','description',"Referral-style video ads that bring contractors 10 exclusive, qualified leads in 21 days, guaranteed. We film, run the ads, call every lead and book it on your calendar.");
+  meta('property','og:title',"Video Ads for Home Service Contractors | Spotlight Locally");
+  meta('property','og:description',"Referral-style video ads that bring contractors 10 exclusive, qualified leads in 21 days, guaranteed. We film, run the ads, call every lead and book it on your calendar.");
+  if(!document.head.querySelector('link[rel="canonical"]')){var c=document.createElement('link');c.rel='canonical';c.href='https://spotlightlocally.com/';document.head.appendChild(c);}
+})();
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  /* page shell: lets this block run edge to edge inside GHL. Carried over from the old stylesheet so that sheet can be deleted. */
+  html, body { margin: 0 !important; padding: 0 !important; overflow-x: hidden; }
+  .c-section, .c-wrapper, .c-row, .c-column, .inner, .widget-container, .c-custom-code, .custom-code, .hl_page-preview--content { padding: 0 !important; margin: 0 auto !important; max-width: 100% !important; width: 100% !important; overflow: visible !important; }
+  #slsite, #slsite * { box-sizing: border-box; margin: 0; padding: 0; }
+  #slsite {
+    --navy: #1f2a44; --gold: #f2b632; --paper: #ffffff; --mist: #eef1f6; --slate: #4a5568; --line: #cfd6e2; --fog: #c5cee0;
+    --cond: "Barlow Condensed", "Arial Narrow", Arial, sans-serif;
+    font-family: "Barlow", Arial, sans-serif; color: var(--navy); background: var(--paper); width: 100%; font-size: 21px; line-height: 1.5;
+  }
+  #slsite .sl-in { max-width: 1120px; margin: 0 auto; padding: 0 40px; }
+  #slsite a { color: inherit; text-decoration: none; }
+  #slsite ul, #slsite ol { list-style: none; }
+  #slsite img { max-width: 100%; }
+  /* the old page stylesheet styles bare h1, h2, h3: pin ours */
+  #slsite h1, #slsite h2, #slsite h3 { font-family: inherit; letter-spacing: normal; text-transform: none; }
+  #slsite a:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+  #slsite .sl-btn { display: inline-block; background: var(--gold); color: var(--navy); font-weight: 700; font-size: 23px; line-height: 1.2; padding: 18px 44px; border-radius: 2px; white-space: nowrap; }
+  #slsite .sl-btn:hover { background: #ffc94f; }
+  #slsite .sl-pre { font-size: 18px; font-weight: 600; color: var(--slate); margin-bottom: 8px; }
+  #slsite h2 { font-family: var(--cond); font-weight: 700; font-size: 46px; line-height: 1.02; letter-spacing: -0.005em; }
+  #slsite .sl-lead { color: var(--slate); margin-top: 14px; font-size: 20px; }
+
+  /* hero */
+  #slsite .sl-hero { color: #fff; background: linear-gradient(to bottom, var(--navy) 0, var(--navy) calc(100% - 64px), var(--paper) calc(100% - 64px)); padding-top: 28px; }
+  #slsite .sl-top { display: flex; justify-content: space-between; align-items: center; gap: 16px; font-size: 18px; font-weight: 600; }
+  #slsite .sl-brand { display: flex; align-items: center; gap: 12px; font-size: 20px; }
+  #slsite .sl-mark { width: 40px; height: 40px; border-radius: 50%; border: 2px solid var(--gold); display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 700; flex: none; }
+  #slsite .sl-top .sl-for { color: var(--fog); text-align: right; }
+  #slsite .sl-hero h1 { font-family: var(--cond); font-weight: 700; font-size: 92px; line-height: 0.96; letter-spacing: -0.01em; max-width: 980px; margin-top: 60px; }
+  #slsite .sl-hero .sl-kick { font-family: var(--cond); font-weight: 600; font-size: 44px; line-height: 1; margin-top: 14px; }
+  #slsite .sl-hero .sl-sub { font-size: 24px; color: var(--fog); max-width: 720px; margin-top: 28px; }
+  #slsite .sl-hero .sl-act { display: flex; align-items: center; gap: 24px; margin-top: 30px; }
+  #slsite .sl-hero .sl-note { font-size: 18px; color: var(--fog); max-width: 430px; line-height: 1.4; }
+
+  /* job ticket */
+  #slsite .sl-ticket { margin-top: 52px; background: var(--paper); color: var(--navy); border: 1px solid var(--line); border-top: 6px solid var(--gold); display: grid; grid-template-columns: 1.6fr 0.7fr 1.1fr 1fr; }
+  #slsite .sl-ticket > div { padding: 20px 26px 22px; border-left: 1px solid var(--line); display: flex; flex-direction: column; justify-content: space-between; }
+  #slsite .sl-ticket > div:first-child { border-left: 0; }
+  #slsite .sl-ticket > div:first-child { justify-content: flex-start; }
+  #slsite .sl-ticket .sl-lab { font-size: 17px; font-weight: 600; color: var(--slate); }
+  #slsite .sl-ticket .sl-name { font-family: var(--cond); font-weight: 700; font-size: 34px; line-height: 1.05; margin-top: 4px; }
+  #slsite .sl-ticket .sl-job { font-size: 19px; margin-top: 4px; }
+  #slsite .sl-ticket .sl-n { font-family: var(--cond); font-weight: 700; font-size: 62px; line-height: 0.95; margin-top: 2px; }
+
+  #slsite .sl-trades { display: grid; grid-template-columns: repeat(4, 1fr); align-items: start; gap: 12px 24px; padding: 30px 0 0; font-size: 18px; color: var(--slate); }
+  #slsite .sl-trades li { padding-left: 14px; border-left: 2px solid var(--gold); line-height: 1.3; }
+  @media (max-width: 640px) { #slsite .sl-trades { grid-template-columns: 1fr 1fr; gap: 10px 16px; padding-top: 22px; font-size: 17px; } }
+
+  /* navy case band */
+  #slsite .sl-case { background: var(--navy); color: #fff; padding: 76px 0 80px; margin-top: 64px; }
+  #slsite .sl-case .sl-in { display: grid; grid-template-columns: 1fr 280px; gap: 80px; align-items: center; }
+  #slsite .sl-case .sl-pre { color: var(--fog); }
+  #slsite .sl-case h2 { font-size: 60px; margin-bottom: 20px; }
+  #slsite .sl-case p { color: var(--fog); max-width: 58ch; }
+  #slsite .sl-case figure img { display: block; width: 100%; height: auto; border-radius: 4px; }
+  #slsite .sl-case figcaption { margin-top: 12px; font-size: 18px; color: var(--fog); }
+
+  /* body blocks: heading in a left rail, content on the right */
+  #slsite .sl-blk { display: grid; grid-template-columns: 300px 1fr; gap: 64px; padding: 72px 0; border-top: 1px solid var(--line); }
+  #slsite .sl-blk.sl-first { border-top: 0; }
+  #slsite .sl-blk p { max-width: 62ch; }
+
+  /* results rows */
+  #slsite .sl-rrow { display: grid; grid-template-columns: 1.3fr 0.6fr 0.9fr 0.9fr; gap: 0 20px; align-items: end; padding: 22px 0 6px; border-top: 2px solid var(--navy); }
+  #slsite .sl-rrow .sl-who { align-self: start; }
+  #slsite .sl-rrow .sl-who img { display: block; max-height: 40px; max-width: 140px; width: auto; height: auto; margin-bottom: 10px; }
+  #slsite .sl-rrow .sl-rc { font-weight: 700; font-size: 23px; line-height: 1.25; }
+  #slsite .sl-rrow .sl-rt { font-size: 18px; color: var(--slate); }
+  #slsite .sl-rrow .sl-n { font-family: var(--cond); font-weight: 700; font-size: 46px; line-height: 0.95; }
+  #slsite .sl-rrow .sl-l { font-size: 18px; color: var(--slate); line-height: 1.3; margin-top: 2px; }
+  #slsite .sl-rnote { font-size: 19px; padding: 8px 0 22px; }
+  #slsite .sl-blk p.sl-fine { font-size: 17px; color: var(--slate); border-top: 1px solid var(--line); padding-top: 14px; max-width: none; }
+
+  /* why it works */
+  #slsite .sl-why > li { padding: 26px 0; border-top: 1px solid var(--line); }
+  #slsite .sl-why > li:first-child { border-top: 2px solid var(--navy); }
+  #slsite .sl-why .sl-tag { font-size: 18px; font-weight: 600; color: var(--slate); }
+  #slsite .sl-why h3 { font-size: 28px; font-weight: 700; line-height: 1.2; margin: 4px 0 10px; max-width: 26ch; }
+  #slsite .sl-why > li.sl-wide h3 { max-width: 34ch; }
+  #slsite .sl-intro { margin-bottom: 30px; }
+
+  /* steps */
+  #slsite .sl-steps li { display: grid; grid-template-columns: 56px 250px 1fr; gap: 0 24px; padding: 26px 0; border-top: 1px solid var(--line); align-items: start; }
+  #slsite .sl-steps li:first-child { border-top: 2px solid var(--navy); }
+  #slsite .sl-steps .sl-sn { font-family: var(--cond); font-weight: 700; font-size: 60px; line-height: 0.85; }
+  #slsite .sl-steps .sl-tag { font-size: 18px; font-weight: 600; color: var(--slate); }
+  #slsite .sl-steps h3 { font-weight: 700; font-size: 24px; line-height: 1.25; margin-top: 4px; }
+
+  /* what you do */
+  #slsite .sl-split { display: grid; grid-template-columns: 1fr 1.25fr; gap: 0; border: 1px solid var(--line); }
+  #slsite .sl-split > div { padding: 28px 30px 30px; }
+  #slsite .sl-split h3 { font-family: var(--cond); font-weight: 700; font-size: 30px; line-height: 1; margin-bottom: 14px; }
+  #slsite .sl-split li { position: relative; padding: 11px 0 11px 30px; border-top: 1px solid var(--line); font-size: 20px; line-height: 1.4; }
+  #slsite .sl-split li::before { position: absolute; left: 0; top: 7px; font-size: 22px; font-weight: 700; }
+  #slsite .sl-split .sl-never li::before { content: "\00d7"; top: 4px; font-size: 26px; }
+  #slsite .sl-split .sl-handle { background: var(--navy); color: #fff; }
+  #slsite .sl-split .sl-handle li { border-top-color: #3d4a6b; }
+  #slsite .sl-split .sl-handle li::before { content: "\2713"; color: var(--gold); font-size: 18px; top: 11px; }
+
+  /* testimonials */
+  #slsite .sl-said { background: var(--mist); padding: 76px 0 72px; }
+  #slsite .sl-tgrid { display: grid; grid-template-columns: 1fr 1fr; gap: 56px 56px; margin-top: 36px; }
+  #slsite .sl-t { display: grid; grid-template-columns: 200px 1fr; gap: 0 28px; align-items: start; scroll-margin-top: 24px; }
+  #slsite .sl-frame { position: relative; aspect-ratio: 9 / 16; background: #000; border-radius: 4px; overflow: hidden; }
+  #slsite .sl-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  #slsite .sl-t .sl-q { font-size: 23px; font-weight: 600; line-height: 1.35; }
+  #slsite .sl-t .sl-q2 { font-size: 19px; color: var(--slate); margin-top: 12px; }
+  #slsite .sl-t .sl-a { margin-top: 16px; padding-top: 12px; border-top: 2px solid var(--navy); font-weight: 700; font-size: 19px; line-height: 1.35; }
+  #slsite .sl-t .sl-a span { display: block; font-weight: 400; color: var(--slate); }
+  #slsite .sl-t .sl-tn { font-size: 17px; color: var(--slate); margin-top: 8px; }
+  #slsite .sl-t .sl-watch, #slsite .sl-yt a, #slsite .sl-foot a { text-decoration: underline; text-underline-offset: 3px; }
+  #slsite .sl-t .sl-watch { display: inline-block; margin-top: 10px; font-size: 18px; font-weight: 600; }
+  #slsite .sl-yt { margin-top: 44px; font-weight: 600; }
+
+  /* track record */
+  #slsite .sl-cases li { display: grid; grid-template-columns: 60px 190px 1fr; gap: 0 22px; padding: 24px 0; border-top: 1px solid var(--line); align-items: start; }
+  #slsite .sl-cases li:first-child { border-top: 2px solid var(--navy); }
+  #slsite .sl-cases img { width: 60px; height: 60px; border-radius: 50%; object-fit: cover; display: block; background: var(--mist); }
+  #slsite .sl-cases .sl-who { font-weight: 700; font-size: 23px; line-height: 1.2; }
+  #slsite .sl-cases .sl-cat { font-size: 18px; color: var(--slate); margin-top: 2px; }
+  #slsite .sl-cases .sl-big { font-family: var(--cond); font-weight: 700; font-size: 38px; line-height: 1; }
+  #slsite .sl-cases .sl-anchor { font-size: 18px; font-weight: 600; color: var(--slate); margin: 4px 0 8px; }
+  #slsite .sl-cases .sl-desc { font-size: 19px; }
+
+  /* final cta + footer */
+  #slsite .sl-cta { background: var(--navy); color: #fff; padding: 84px 0 72px; scroll-margin-top: 0; }
+  #slsite .sl-cta .sl-pre { color: var(--fog); }
+  #slsite .sl-cta h2 { font-size: 84px; line-height: 0.96; max-width: 980px; }
+  #slsite .sl-cta .sl-kick { font-family: var(--cond); font-weight: 600; font-size: 40px; line-height: 1; margin-top: 12px; }
+  #slsite .sl-cta p.sl-say { color: var(--fog); max-width: 62ch; margin-top: 24px; }
+  #slsite .sl-cal { background: var(--paper); margin-top: 40px; border-top: 6px solid var(--gold); padding: 8px; }
+  #slsite .sl-foot { padding: 30px 0 38px; font-size: 18px; color: var(--slate); }
+  #slsite .sl-foot .sl-in { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 14px 40px; }
+  #slsite .sl-foot .sl-id { display: flex; align-items: center; gap: 14px; font-weight: 700; color: var(--navy); font-size: 20px; }
+  #slsite .sl-foot .sl-id img { width: 56px; height: 56px; display: block; }
+  #slsite .sl-foot .sl-g { display: flex; flex-wrap: wrap; gap: 4px 26px; }
+
+  @media (max-width: 960px) {
+    #slsite .sl-hero h1 { font-size: 68px; margin-top: 44px; }
+    #slsite .sl-blk { grid-template-columns: 1fr; gap: 24px; padding: 52px 0; }
+    #slsite .sl-case .sl-in { grid-template-columns: 1fr 220px; gap: 40px; }
+    #slsite .sl-case h2 { font-size: 46px; }
+    #slsite .sl-tgrid { grid-template-columns: 1fr; gap: 44px; }
+    #slsite .sl-cta h2 { font-size: 60px; }
+  }
+
+  @media (max-width: 640px) {
+    #slsite { font-size: 20px; }
+    #slsite .sl-in { padding: 0 20px; }
+    #slsite h2 { font-size: 36px; }
+    #slsite .sl-btn { display: block; text-align: center; font-size: 21px; padding: 18px 16px; }
+    #slsite .sl-hero { padding-top: 18px; background: linear-gradient(to bottom, var(--navy) 0, var(--navy) calc(100% - 48px), var(--paper) calc(100% - 48px)); }
+    #slsite .sl-top { font-size: 17px; align-items: flex-start; }
+    #slsite .sl-brand { font-size: 18px; gap: 9px; }
+    #slsite .sl-mark { width: 32px; height: 32px; font-size: 12px; }
+    #slsite .sl-top .sl-for { max-width: 180px; line-height: 1.25; }
+    #slsite .sl-hero h1 { font-size: 46px; line-height: 0.98; margin-top: 26px; }
+    #slsite .sl-hero .sl-kick { font-size: 30px; margin-top: 10px; }
+    #slsite .sl-hero .sl-sub { font-size: 20px; margin-top: 16px; }
+    #slsite .sl-hero .sl-act { flex-direction: column; align-items: stretch; gap: 12px; margin-top: 20px; }
+    #slsite .sl-hero .sl-note { max-width: none; font-size: 17px; }
+    #slsite .sl-ticket { margin-top: 30px; grid-template-columns: 0.8fr 1.1fr 1fr; }
+    #slsite .sl-ticket > div { padding: 14px 14px 16px; display: flex; flex-direction: column; justify-content: space-between; }
+    #slsite .sl-ticket > div:first-child { grid-column: 1 / -1; border-bottom: 1px solid var(--line); }
+    #slsite .sl-ticket > div:nth-child(2) { border-left: 0; }
+    #slsite .sl-ticket .sl-lab { font-size: 17px; line-height: 1.25; }
+    #slsite .sl-ticket .sl-name { font-size: 28px; }
+    #slsite .sl-ticket .sl-n { font-size: 44px; }
+    #slsite .sl-case { padding: 48px 0 52px; margin-top: 40px; }
+    #slsite .sl-case .sl-in { grid-template-columns: 1fr; gap: 30px; }
+    #slsite .sl-case h2 { font-size: 40px; margin-bottom: 14px; }
+    #slsite .sl-case figure { max-width: 240px; }
+    #slsite .sl-blk { padding: 40px 0; gap: 18px; }
+    #slsite .sl-rrow { grid-template-columns: 0.7fr 1fr 1fr; gap: 14px 12px; align-items: start; }
+    #slsite .sl-rrow .sl-who { grid-column: 1 / -1; }
+    #slsite .sl-rrow .sl-n { font-size: 38px; }
+    #slsite .sl-why h3 { font-size: 25px; }
+    #slsite .sl-steps li { grid-template-columns: 40px 1fr; gap: 6px 14px; padding: 20px 0; }
+    #slsite .sl-steps .sl-sn { font-size: 46px; grid-row: span 2; }
+    #slsite .sl-steps li p { grid-column: 2; }
+    #slsite .sl-split { grid-template-columns: 1fr; }
+    #slsite .sl-split > div { padding: 22px 20px 24px; }
+    #slsite .sl-said { padding: 44px 0 44px; }
+    #slsite .sl-tgrid { margin-top: 24px; gap: 40px; }
+    #slsite .sl-t { grid-template-columns: 1fr; }
+    #slsite .sl-t .sl-frame { width: 100%; max-width: 260px; margin-bottom: 18px; }
+    #slsite .sl-cases li { grid-template-columns: 52px 1fr; gap: 4px 14px; padding: 20px 0; }
+    #slsite .sl-cases img { width: 52px; height: 52px; grid-row: span 2; }
+    #slsite .sl-cases li > div:last-child { grid-column: 2; margin-top: 8px; }
+    #slsite .sl-cases .sl-big { font-size: 32px; }
+    #slsite .sl-cta { padding: 52px 0 44px; }
+    #slsite .sl-cta h2 { font-size: 44px; }
+    #slsite .sl-cta .sl-kick { font-size: 30px; }
+    #slsite .sl-cal { margin: 28px -12px 0; padding: 4px; }
+    #slsite .sl-foot .sl-in { flex-direction: column; align-items: flex-start; }
+  }
+  /* guarantee + mid-page buttons */
+  #slsite .sl-get { margin-top: 12px; background: var(--navy); color: #fff; padding: 30px 34px 32px; }
+  #slsite .sl-get .sl-lab { font-size: 18px; font-weight: 600; color: var(--gold); }
+  #slsite .sl-get .sl-big { font-family: var(--cond); font-weight: 700; font-size: 46px; line-height: 1; margin: 6px 0 12px; }
+  #slsite .sl-get p { color: var(--fog); }
+  #slsite .sl-go2 { display: flex; align-items: center; flex-wrap: wrap; gap: 14px 22px; margin-top: 34px; font-size: 19px; color: var(--slate); }
+  #slsite .sl-go2.sl-solo { margin: -24px 0 72px; padding-left: 364px; }
+  #slsite .sl-feat { margin-top: 36px; padding-bottom: 48px; border-bottom: 1px solid var(--line); }
+  #slsite .sl-t.sl-big { grid-template-columns: 300px 1fr; gap: 0 56px; align-items: center; }
+  #slsite .sl-t.sl-big .sl-q { font-size: 30px; line-height: 1.25; max-width: 24em; }
+  #slsite .sl-t.sl-big .sl-q2 { font-size: 21px; max-width: 34em; }
+  #slsite .sl-sub3 { font-family: var(--cond); font-weight: 700; font-size: 32px; line-height: 1; margin-top: 44px; }
+  #slsite .sl-tgrid { grid-template-columns: repeat(3, 1fr); gap: 40px; margin-top: 26px; }
+  #slsite .sl-tgrid .sl-t { grid-template-columns: 1fr; align-content: start; }
+  #slsite .sl-tgrid .sl-t .sl-frame { width: 190px; margin-bottom: 18px; }
+  #slsite .sl-yt { margin-top: 30px; }
+  @media (max-width: 960px) {
+    #slsite .sl-go2.sl-solo { padding-left: 0; margin: -8px 0 52px; }
+    #slsite .sl-tgrid { grid-template-columns: 1fr; }
+    #slsite .sl-t.sl-big { grid-template-columns: 240px 1fr; gap: 0 32px; }
+    #slsite .sl-t.sl-big .sl-q { font-size: 27px; }
+    #slsite .sl-tgrid .sl-t { grid-template-columns: 190px 1fr; }
+    #slsite .sl-tgrid .sl-t .sl-frame { margin-bottom: 0; }
+  }
+  @media (max-width: 640px) {
+    #slsite .sl-get { padding: 24px 20px 26px; }
+    #slsite .sl-get .sl-big { font-size: 36px; }
+    #slsite .sl-go2 { flex-direction: column; align-items: stretch; text-align: center; margin-top: 26px; }
+    #slsite .sl-go2.sl-solo { margin: 0 0 40px; }
+    #slsite .sl-feat { margin-top: 24px; padding-bottom: 36px; }
+    #slsite .sl-t.sl-big, #slsite .sl-tgrid .sl-t { grid-template-columns: 1fr; }
+    #slsite .sl-t.sl-big .sl-q { font-size: 25px; }
+    #slsite .sl-t.sl-big .sl-frame { max-width: 260px; margin-bottom: 18px; }
+    #slsite .sl-tgrid .sl-t .sl-frame { width: 100%; max-width: 220px; margin-bottom: 18px; }
+    #slsite .sl-sub3 { font-size: 28px; margin-top: 36px; }
+  }
+
+  /* click-to-load video */
+  #slsite .sl-ytp { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; padding: 0; background: #000; cursor: pointer; display: block; }
+  #slsite .sl-ytp img { width: 100%; height: 100%; object-fit: cover; display: block; max-width: none; }
+  #slsite .sl-ytp span { position: absolute; left: 50%; top: 50%; width: 68px; height: 68px; margin: -34px 0 0 -34px; border-radius: 50%; background: var(--gold); }
+  #slsite .sl-ytp span::after { content: ""; position: absolute; left: 27px; top: 20px; border-style: solid; border-width: 14px 0 14px 22px; border-color: transparent transparent transparent var(--navy); }
+  #slsite .sl-ytp:focus-visible { outline: 3px solid var(--gold); outline-offset: -3px; }
+
+  #slsite .sl-me { display: block; width: 120px; height: 120px; border-radius: 50%; object-fit: cover; margin-bottom: 18px; border: 3px solid var(--gold); }
+  /* guard against leftover theme or old-page CSS */
+  #slsite .sl-cases { display: block; }
+  #slsite .sl-cases li { width: auto; float: none; }
+  /* phone first screen: headline, proof, button. Supporting copy moves below the button. */
+  @media (max-width: 640px) {
+    #slsite .sl-hero { background: var(--navy); padding: 14px 0 30px; }
+    #slsite .sl-hero .sl-in { display: flex; flex-direction: column; }
+    #slsite .sl-top { order: 0; }
+    #slsite .sl-top .sl-for { display: none; }
+    #slsite .sl-brand { white-space: nowrap; }
+    #slsite .sl-hero h1 { order: 1; margin-top: 20px; font-size: 44px; }
+    #slsite .sl-hero .sl-kick { order: 2; margin-top: 8px; }
+    #slsite .sl-ticket { order: 3; margin-top: 18px; border-top-width: 5px; }
+    #slsite .sl-hero .sl-act { order: 4; margin-top: 16px; }
+    #slsite .sl-hero .sl-sub { order: 5; margin-top: 20px; font-size: 19px; }
+    #slsite .sl-hero .sl-note { text-align: left; }
+    #slsite .sl-ticket > div { padding: 10px 12px 12px; }
+    #slsite .sl-ticket > div:first-child { padding: 10px 12px; }
+    #slsite .sl-ticket > div:first-child .sl-lab { display: none; }
+    #slsite .sl-ticket .sl-name { font-size: 24px; margin-top: 0; }
+    #slsite .sl-ticket .sl-job { font-size: 16px; margin-top: 2px; line-height: 1.3; }
+    #slsite .sl-ticket .sl-lab { font-size: 15px; line-height: 1.2; }
+    #slsite .sl-ticket .sl-n { font-size: 38px; margin-top: 4px; }
+  }
+  /* v7: first screen cut to headline, button and one result. Supporting copy sits under the hero. */
+  #slsite .sl-hero .sl-act { margin-top: 34px; }
+  #slsite .sl-ticket > div:first-child { justify-content: center; }
+  #slsite .sl-ticket .sl-job { color: var(--slate); }
+  #slsite .sl-sub { font-size: 26px; line-height: 1.4; max-width: 820px; margin-top: 44px; color: var(--navy); }
+  #slsite .sl-note { font-size: 19px; color: var(--slate); max-width: 820px; margin-top: 14px; }
+  #slsite .sl-trades { padding-top: 34px; }
+  @media (max-width: 640px) {
+    #slsite .sl-hero .sl-act { margin-top: 16px; }
+    #slsite .sl-ticket { grid-template-columns: 1fr 1fr 1fr; }
+    #slsite .sl-ticket > div:first-child { display: flex; flex-direction: row; justify-content: space-between; align-items: baseline; }
+    #slsite .sl-ticket .sl-job { margin-top: 0; font-size: 17px; }
+    #slsite .sl-ticket .sl-lab { font-size: 17px; }
+    #slsite .sl-sub { font-size: 21px; margin-top: 30px; }
+    #slsite .sl-note { font-size: 18px; margin-top: 12px; }
+    #slsite .sl-trades { padding-top: 24px; }
+  }
+  /* the hero fills the first screen so nothing else crowds it */
+  #slsite .sl-hero { min-height: min(100vh, 940px); min-height: min(100svh, 940px); display: flex; }
+  #slsite .sl-hero > .sl-in { width: 100%; display: flex; flex-direction: column; }
+  #slsite .sl-hero .sl-act { margin-bottom: 52px; }
+  #slsite .sl-hero .sl-ticket { margin-top: auto; }
+  @media (max-width: 640px) {
+    #slsite .sl-hero { min-height: 100vh; min-height: 100svh; padding-bottom: 26px; }
+    #slsite .sl-hero h1 { margin-top: auto; font-size: 52px; padding-top: 24px; }
+    #slsite .sl-hero .sl-kick { font-size: 32px; margin-top: 12px; }
+    #slsite .sl-hero .sl-ticket { margin-top: 30px; }
+    #slsite .sl-hero .sl-act { margin: 18px 0 auto; }
+  }
+  /* team */
+  #slsite .sl-team { padding: 72px 0; }
+  #slsite .sl-duo { display: grid; grid-template-columns: 1fr 1fr; gap: 0 56px; margin-top: 30px; }
+  #slsite .sl-p { display: grid; grid-template-columns: 120px 1fr; gap: 0 26px; align-items: start; padding-top: 26px; border-top: 2px solid var(--navy); }
+  #slsite .sl-p .sl-me { margin-bottom: 0; }
+  #slsite .sl-mono { display: flex; align-items: center; justify-content: center; background: var(--navy); color: var(--gold); font-family: var(--cond); font-weight: 700; font-size: 56px; line-height: 1; }
+  #slsite .sl-pn { font-family: var(--cond); font-weight: 700; font-size: 40px; line-height: 1; }
+  #slsite .sl-pr { font-size: 19px; font-weight: 600; color: var(--slate); margin: 6px 0 12px; }
+  #slsite .sl-p p { font-size: 20px; }
+  @media (max-width: 960px) { #slsite .sl-duo { grid-template-columns: 1fr; gap: 34px; } #slsite .sl-team { padding: 52px 0; } }
+  @media (max-width: 640px) {
+    #slsite .sl-team { padding: 40px 0; }
+    #slsite .sl-p { grid-template-columns: 84px 1fr; gap: 0 16px; padding-top: 20px; }
+    #slsite .sl-p .sl-me { width: 84px; height: 84px; }
+    #slsite .sl-mono { font-size: 40px; }
+    #slsite .sl-pn { font-size: 32px; }
+    #slsite .sl-p p { grid-column: 1 / -1; }
+  }
+  #slsite .sl-team .sl-why2 { color: var(--navy); font-size: 23px; max-width: 34em; }
+  #slsite .sl-mis2 { font-family: var(--cond); font-weight: 700; font-size: 38px; line-height: 1.08; max-width: 22em; margin: 22px 0 8px; padding-left: 20px; border-left: 6px solid var(--gold); }
+  @media (max-width: 640px) { #slsite .sl-mis2 { font-size: 28px; padding-left: 14px; } }
+  @media (max-width: 640px) { #slsite .sl-team .sl-why2 { font-size: 20px; } }
+  /* v18: result strip sits flush on the bottom edge of the navy hero instead of straddling it */
+  @media (min-width: 641px) {
+    #slsite .sl-hero { background: var(--navy); padding-bottom: 0; }
+    #slsite .sl-hero .sl-ticket { border-left: 0; border-right: 0; border-bottom: 0; }
+  }
+  /* top link */
+  #slsite .sl-nav { display: flex; align-items: center; gap: 28px; }
+  #slsite .sl-nav a { color: #fff; font-weight: 600; text-decoration: underline; text-decoration-color: var(--gold); text-decoration-thickness: 2px; text-underline-offset: 6px; padding: 8px 0; white-space: nowrap; }
+  #slsite .sl-nav a:hover { color: var(--gold); }
+  #slsite .sl-team { scroll-margin-top: 12px; }
+  @media (max-width: 640px) { #slsite .sl-nav a { font-size: 17px; } }
+  /* v20: result strip runs the full width of the screen */
+  @media (min-width: 641px) {
+    #slsite .sl-hero .sl-ticket { position: relative; z-index: 0; background: transparent; border-top: 0; }
+    #slsite .sl-hero .sl-ticket::before { content: ""; position: absolute; z-index: -1; top: 0; bottom: 0; left: 50%; width: 100vw; transform: translateX(-50%); background: var(--paper); border-top: 6px solid var(--gold); }
+    #slsite .sl-hero .sl-ticket > div { padding-top: 26px; }
+    #slsite .sl-hero .sl-ticket > div:first-child { padding-left: 0; }
+  }
+  /* v21: separate white menu bar, tighter hero */
+  #slsite .sl-bar { background: var(--paper); border-bottom: 1px solid var(--line); padding: 12px 0; }
+  #slsite .sl-bar .sl-in { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+  #slsite .sl-bar .sl-brand { color: var(--navy); font-weight: 700; font-size: 21px; white-space: nowrap; }
+  #slsite .sl-links { display: flex; align-items: center; gap: 6px; }
+  #slsite .sl-links a { font-size: 18px; font-weight: 600; color: var(--navy); padding: 10px 16px; border-radius: 2px; white-space: nowrap; }
+  #slsite .sl-links a:hover { background: var(--mist); }
+  #slsite .sl-links a.sl-btn { margin-left: 14px; padding: 11px 22px; }
+  #slsite .sl-links a.sl-btn:hover { background: #ffc94f; }
+  #slsite .sl-blk[id] { scroll-margin-top: 8px; }
+  #slsite .sl-tagline { order: 0; font-size: 18px; font-weight: 600; color: var(--fog); }
+  #slsite .sl-hero { min-height: 0; padding-top: 40px; }
+  #slsite .sl-hero h1 { margin-top: 10px; }
+  #slsite .sl-hero .sl-act { margin: 30px 0 44px; }
+  #slsite .sl-hero .sl-ticket { margin-top: 0; }
+  @media (max-width: 960px) { #slsite .sl-links a.sl-wide-only:not(.sl-btn) { display: none; } }
+  @media (max-width: 640px) {
+    #slsite .sl-bar { padding: 8px 0; }
+    #slsite .sl-bar .sl-brand { font-size: 19px; }
+    #slsite .sl-links a.sl-wide-only { display: none; }
+    #slsite .sl-links a { padding: 10px 0 10px 12px; text-decoration: underline; text-decoration-color: var(--gold); text-decoration-thickness: 2px; text-underline-offset: 5px; }
+    #slsite .sl-tagline { display: none; }
+    #slsite .sl-hero { min-height: 0; padding: 22px 0 26px; }
+    #slsite .sl-hero h1 { margin-top: 0; padding-top: 0; font-size: 48px; }
+    #slsite .sl-hero .sl-ticket { margin-top: 20px; }
+    #slsite .sl-hero .sl-act { margin: 16px 0 0; }
+  }
+  /* lead flow diagram */
+  #slsite .sl-flow { grid-column: 1 / -1; background: var(--mist); padding: 34px 36px 38px; }
+  #slsite .sl-flow h3 { font-family: var(--cond); font-weight: 700; font-size: 32px; line-height: 1; margin-bottom: 26px; }
+  #slsite .sl-flow ol { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0 22px; position: relative; }
+  #slsite .sl-flow ol::before { content: ""; position: absolute; left: 36px; right: calc((100% - 88px) / 5 - 36px); top: 36px; height: 2px; background: var(--navy); }
+  #slsite .sl-flow li { position: relative; }
+  #slsite .sl-flow li:not(:last-child)::after { content: ""; position: absolute; top: 30px; right: -17px; width: 10px; height: 10px; border-top: 2px solid var(--navy); border-right: 2px solid var(--navy); transform: rotate(45deg); background: transparent; }
+  #slsite .sl-ic { position: relative; width: 72px; height: 72px; border-radius: 50%; background: var(--paper); border: 2px solid var(--navy); display: flex; align-items: center; justify-content: center; margin-bottom: 16px; }
+  #slsite .sl-ic svg { width: 44px; height: 44px; fill: none; stroke: var(--navy); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+  #slsite .sl-ic svg .g { fill: var(--gold); stroke: var(--navy); }
+  #slsite .sl-ic svg .go { stroke: #c98a00; stroke-width: 3; }
+  #slsite .sl-flow .sl-ft { font-weight: 700; font-size: 20px; line-height: 1.2; margin-bottom: 6px; }
+  #slsite .sl-flow p { font-size: 17px; line-height: 1.4; color: var(--slate); max-width: none; }
+  @media (max-width: 960px) {
+    #slsite .sl-flow { padding: 26px 20px 28px; }
+    #slsite .sl-flow ol { grid-template-columns: 1fr; gap: 22px; }
+    #slsite .sl-flow ol::before { left: 31px; right: auto; top: 20px; bottom: 40px; width: 2px; height: auto; }
+    #slsite .sl-flow li { display: grid; grid-template-columns: 64px 1fr; gap: 0 16px; align-items: start; }
+    #slsite .sl-flow li:not(:last-child)::after { display: none; }
+    #slsite .sl-ic { width: 64px; height: 64px; margin-bottom: 0; }
+    #slsite .sl-ic svg { width: 34px; height: 34px; }
+    #slsite .sl-flow .sl-ft { margin-top: 6px; }
+  }
+  /* section illustrations in the left rail */
+  #slsite .sl-art { margin-top: 30px; }
+  #slsite .sl-art svg { display: block; width: 190px; height: auto; fill: none; stroke: var(--navy); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  #slsite .sl-art svg .g { fill: var(--gold); }
+  #slsite .sl-art svg .go { stroke: #c98a00; stroke-width: 3.500; }
+  @media (max-width: 960px) { #slsite .sl-art { margin-top: 18px; } #slsite .sl-art svg { width: 130px; } }
+  /* phone: trades as a ruled two-column list */
+  @media (max-width: 640px) {
+    #slsite .sl-trades { grid-template-columns: 1fr 1fr; gap: 0 20px; align-items: stretch; padding-top: 22px; font-size: 17px; }
+    #slsite .sl-trades li { border-left: 0; padding: 11px 0; border-top: 1px solid var(--line); display: flex; align-items: center; line-height: 1.25; color: var(--navy); font-weight: 600; }
+    #slsite .sl-trades li:nth-last-child(-n+2) { border-bottom: 1px solid var(--line); }
+  }
+  /* v30: trades as a bulleted list at every width */
+  #slsite .sl-trades { align-items: start; gap: 14px 24px; color: var(--navy); font-weight: 600; }
+  #slsite .sl-trades li { position: relative; display: block; border: 0; padding: 0 0 0 22px; line-height: 1.3; }
+  #slsite .sl-trades li::before { content: ""; position: absolute; left: 0; top: 0.36em; width: 11px; height: 11px; background: var(--gold); border-radius: 2px; }
+  @media (max-width: 640px) {
+    #slsite .sl-trades { gap: 12px 16px; }
+    #slsite .sl-trades li, #slsite .sl-trades li:nth-last-child(-n+2) { border: 0; padding: 0 0 0 20px; display: block; }
+  }
+  /* client logos larger; TRJ's file has wide white margins above and below, so crop them */
+  #slsite .sl-rrow .sl-who img { max-height: 60px; max-width: 170px; margin-bottom: 12px; }
+  #slsite .sl-rrow .sl-who img.sl-trj { width: 160px; height: 102px; max-height: none; max-width: none; object-fit: cover; object-position: 50% 52%; }
+  @media (max-width: 640px) { #slsite .sl-rrow .sl-who img.sl-trj { width: 140px; height: 90px; } }
+  /* v32: blocks carried over from the Pacific Coast case study */
+  #slsite .sl-roi { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 28px; border-top: 2px solid var(--navy); padding-top: 22px; margin-top: 30px; }
+  #slsite .sl-roi .sl-n { font-family: var(--cond); font-weight: 700; font-size: 46px; line-height: 0.95; }
+  #slsite .sl-roi .sl-l { font-size: 18px; color: var(--slate); line-height: 1.35; margin-top: 6px; }
+  #slsite .sl-stackg { display: grid; grid-template-columns: 1fr 1fr; gap: 0; border: 1px solid var(--line); }
+  #slsite .sl-stackg > div { padding: 26px 30px 24px; border-top: 1px solid var(--line); }
+  #slsite .sl-stackg > div:nth-child(-n+2) { border-top: 0; }
+  #slsite .sl-stackg > div:nth-child(odd) { border-right: 1px solid var(--line); }
+  #slsite .sl-stackg h3 { font-family: var(--cond); font-weight: 700; font-size: 30px; line-height: 1; margin-bottom: 10px; }
+  #slsite .sl-stackg li { position: relative; padding: 9px 0 9px 30px; border-top: 1px solid var(--line); font-size: 19px; line-height: 1.4; }
+  #slsite .sl-stackg li::before { content: "\2713"; position: absolute; left: 2px; top: 9px; color: #c98a00; font-weight: 700; font-size: 19px; }
+  #slsite .sl-stackg > div.sl-dark { background: var(--navy); color: #fff; }
+  #slsite .sl-stackg > div.sl-dark li { border-top-color: #3d4a6b; }
+  #slsite .sl-stackg > div.sl-dark li::before { color: var(--gold); }
+  #slsite .sl-faqs details { border-top: 1px solid var(--line); }
+  #slsite .sl-faqs details:first-child { border-top: 2px solid var(--navy); }
+  #slsite .sl-faqs details:last-child { border-bottom: 1px solid var(--line); }
+  #slsite .sl-faqs summary { cursor: pointer; list-style: none; position: relative; padding: 20px 44px 20px 0; font-weight: 700; font-size: 22px; line-height: 1.3; }
+  #slsite .sl-faqs summary::-webkit-details-marker { display: none; }
+  #slsite .sl-faqs summary::after { content: "+"; position: absolute; right: 6px; top: 14px; font-family: var(--cond); font-size: 34px; color: #c98a00; }
+  #slsite .sl-faqs details[open] summary::after { content: "\2212"; }
+  #slsite .sl-faqs summary:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+  #slsite .sl-faqs details p { padding: 0 0 22px; color: var(--slate); max-width: 62ch; }
+  @media (max-width: 640px) {
+    #slsite .sl-roi { grid-template-columns: 1fr; gap: 18px; }
+    #slsite .sl-stackg { grid-template-columns: 1fr; }
+    #slsite .sl-stackg > div { border-right: 0 !important; padding: 22px 20px; }
+    #slsite .sl-stackg > div:nth-child(2) { border-top: 1px solid var(--line); }
+    #slsite .sl-faqs summary { font-size: 20px; }
+  }
+  #slsite .sl-blk .sl-roi + p.sl-fine { margin-top: 22px; }
+
+  /* v33: one JCS block, stats live in the navy band */
+  #slsite .sl-hero { background: var(--navy); padding-bottom: 40px; }
+  #slsite .sl-case .sl-ticket { margin: 6px 0 28px; }
+  @media (max-width: 1100px) { #slsite .sl-hero { background: var(--navy); padding-bottom: 48px; } }
+  @media (max-width: 640px) { #slsite .sl-hero { padding-bottom: 36px; } #slsite .sl-case .sl-ticket { margin: 4px 0 20px; } }
+</style>
+
+<div id="slsite">
+
+  <!-- ============ HERO ============ -->
+  <div class="sl-bar">
+    <div class="sl-in">
+      <a class="sl-brand" href="#slsite"><span class="sl-mark">SL</span>Spotlight Locally</a>
+      <div class="sl-links">
+        <a class="sl-wide-only" href="#results">Results</a>
+        <a class="sl-wide-only" href="#how">How It Works</a>
+        <a class="sl-wide-only sl-tv-nav" href="#testimonial-videos">Testimonial Videos</a>
+        <a href="#team">Our Team</a>
+        <a href="/blog">Blog</a>
+        <a class="sl-btn sl-sm sl-wide-only" href="#book">Book a Call</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="sl-hero">
+    <div class="sl-in">
+      <p class="sl-tagline">Video Ads for Home Service Contractors</p>
+      <h1>10 exclusive &amp; qualified leads for your best jobs. Guaranteed.</h1>
+      <p class="sl-kick">In 21 days or less.</p>
+      <div class="sl-act">
+        <a class="sl-btn" href="#book">Book a Call</a>
+      </div>
+    </div>
+  </div>
+  <div class="sl-in">
+    <p class="sl-sub">15 video ads that feel like a referral: a real homeowner recommending your business, run only in your service area. Our team calls every lead and books the appointment on your calendar. You are never on camera.</p>
+    <p class="sl-note">No filming on your plate. No AI actors, no AI voices. No leads to chase. One company per trade per service area.</p>
+    <ul class="sl-trades">
+      <li>Kitchen &amp; Bath Remodel</li><li>Electrical</li><li>HVAC</li><li>Roofing</li><li>Concrete &amp; Asphalt</li><li>Plumbing</li><li>Siding</li><li>Windows</li>
+    </ul>
+  </div>
+
+  <!-- ============ CLIENT RESULT ============ -->
+  <div class="sl-case">
+    <div class="sl-in">
+      <div>
+        <div class="sl-pre">Client result</div>
+        <div class="sl-ticket">
+        <div>
+          <div class="sl-name">JCS Electrical</div>
+          <div class="sl-job">36 days</div>
+        </div>
+        <div><div class="sl-lab">leads</div><div class="sl-n">46</div></div>
+        <div><div class="sl-lab">estimates</div><div class="sl-n">6</div></div>
+        <div><div class="sl-lab">quoted</div><div class="sl-n">$113K</div></div>
+        </div>
+        <p>In the nine months before we started, Justin had sold one whole-home generator install, about $20,000 a job. The ads ran only in their own service area. No owner on camera, no AI. One campaign, an ad that felt like a referral, and a page that qualified every lead before the phone rang.</p>
+      </div>
+      <figure>
+        <img src="https://assets.cdn.filesafe.space/ThhrZ9x7zKN4wDXIJi6X/media/6ac5d2fbc478ac55351a90c2.png" alt="The Spotlight Locally ad that produced 46 leads for JCS Electrical" width="280" loading="lazy" decoding="async">
+        <figcaption>The ad behind the 46 leads.</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <div class="sl-in">
+
+    <!-- ============ NEWEST RESULT: PACIFIC COAST ============ -->
+    <div class="sl-blk sl-first" id="pcr">
+      <div>
+        <div class="sl-pre">Newest result: Pacific Coast Renovations</div>
+        <h2>15 video ads. 21 days. $17K cash collected.</h2>
+        <div class="sl-art"><svg viewBox="0 0 190 80" role="img" aria-label="Cash collected"><rect x="4" y="12" width="120" height="64" rx="6"/><circle class="g" cx="64" cy="44" r="18"/><path d="M18 26h12M98 62h12"/></svg></div>
+      </div>
+      <div>
+        <p>Pacific Coast Renovations, a kitchen and bath remodeler in Puyallup, ran bathroom video ads for three weeks. Our creators did all the filming. Nobody from the company went on camera or filmed new footage. The two biggest quotes came from homeowners who filled out the form in the first five days.</p>
+        <div class="sl-roi">
+          <div><div class="sl-n">10 leads</div><div class="sl-l">in 21 days</div></div>
+          <div><div class="sl-n">$59K+</div><div class="sl-l">of work quoted</div></div>
+          <div><div class="sl-n">Paid off</div><div class="sl-l">with the first job</div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ THREE TRADES ============ -->
+    <div class="sl-blk" id="results">
+      <div>
+        <div class="sl-pre">Three trades, same system</div>
+        <h2>It isn't one lucky client</h2>
+        <p class="sl-lead">Same video ad approach, same qualifying page, same phone-rings-instantly setup. Three Washington contractors, three different trades.</p>
+        <div class="sl-art"><svg viewBox="0 0 200 64" role="img" aria-label="Electrical, concrete and remodeling"><rect x="2" y="2" width="60" height="60" rx="4"/><path class="g" d="M36 10L20 36h11l-5 20 18-27H33z"/><rect x="70" y="2" width="60" height="60" rx="4"/><rect class="g" x="84" y="18" width="14" height="14"/><rect x="102" y="18" width="14" height="14"/><rect x="84" y="34" width="14" height="14"/><rect x="102" y="34" width="14" height="14"/><rect x="138" y="2" width="60" height="60" rx="4"/><path d="M156 48V26a8 8 0 0 1 8-8h8a6 6 0 0 1 6 6v2"/><path class="g" d="M178 34c-5 7-5 12 0 12s5-5 0-12z"/></svg></div>
+      </div>
+      <div>
+        <div class="sl-rrow">
+          <div class="sl-who">
+            <img src="https://assets.cdn.filesafe.space/ThhrZ9x7zKN4wDXIJi6X/media/6ae708a2736386d0dcb4f869.jpg" alt="JCS Electrical" loading="lazy">
+            <div class="sl-rc">JCS Electrical</div>
+            <div class="sl-rt">Electrician, Woodinville</div>
+          </div>
+          <div><div class="sl-n">46</div><div class="sl-l">leads</div></div>
+          <div><div class="sl-n">6</div><div class="sl-l">estimates</div></div>
+          <div><div class="sl-n">$113K</div><div class="sl-l">quoted</div></div>
+        </div>
+        <div class="sl-rnote">Whole-home generator installs, about $20,000 a job. 36 days. One install in the nine months before.</div>
+
+        <div class="sl-rrow">
+          <div class="sl-who">
+            <img class="sl-trj" src="https://assets.cdn.filesafe.space/ThhrZ9x7zKN4wDXIJi6X/media/6ae70861ce53a65ab2e278e6.jpg" alt="TRJ Construction" width="160" height="102" loading="lazy">
+            <div class="sl-rc">TRJ Construction</div>
+            <div class="sl-rt">Concrete &amp; asphalt, Lynnwood</div>
+          </div>
+          <div><div class="sl-n">10</div><div class="sl-l">leads</div></div>
+          <div><div class="sl-n">8</div><div class="sl-l">estimates</div></div>
+          <div><div class="sl-n">$64,525</div><div class="sl-l">quoted</div></div>
+        </div>
+        <div class="sl-rnote">8 of 10 leads turned into estimates.</div>
+
+        <div class="sl-rrow">
+          <div class="sl-who">
+            <div class="sl-rc">Pacific Coast Renovations</div>
+            <div class="sl-rt">Kitchen &amp; bath remodeler, Puyallup</div>
+          </div>
+          <div><div class="sl-n">10</div><div class="sl-l">leads</div></div>
+          <div><div class="sl-n">$59,748</div><div class="sl-l">of work quoted</div></div>
+          <div><div class="sl-n">$17,143</div><div class="sl-l">job, cash collected</div></div>
+        </div>
+        <div class="sl-rnote">Bathroom video ads. 21 days. One full bathroom signed and paid.</div>
+
+        <p class="sl-fine">Results from individual campaigns. Yours will differ.</p>
+        <div class="sl-go2"><a class="sl-btn" href="#book">Book a Call</a><span>One company per trade per service area.</span></div>
+      </div>
+    </div>
+
+    <!-- ============ WHY IT WORKS ============ -->
+    <div class="sl-blk">
+      <div>
+        <div class="sl-pre">Why it works</div>
+        <h2>The only ad that wins is the one that feels like a referral</h2>
+        <div class="sl-art"><svg viewBox="0 0 190 92" role="img" aria-label="A recommendation"><path d="M12 4h84a8 8 0 0 1 8 8v44a8 8 0 0 1-8 8H50L28 84l3-20H12a8 8 0 0 1-8-8V12a8 8 0 0 1 8-8z"/><path class="g" d="M54 14l6 12.500 13.500 1.500-10 9.500 2.500 13.500L54 44.500 42 51l2.500-13.500-10-9.500L48 26.500z"/></svg></div>
+      </div>
+      <div>
+        <p class="sl-intro">Homeowners see thousands of ads with a logo, a photo, and a coupon. But the best leads come from referrals. Our ads feel like a referral: a real female homeowner, recommending your business, about the job you want more of.</p>
+        <ul class="sl-why">
+          <li>
+            <div class="sl-tag">It feels like a referral</div>
+            <h3>A person like them, not a business talking about itself</h3>
+            <p>People trust a homeowner recommending a contractor more than a logo telling them anything. That is the benefit of the doubt a referral gets and an ad never does.</p>
+          </li>
+          <li>
+            <div class="sl-tag">The offer filters the price shopper</div>
+            <h3>Built for your best job, not for whoever wants a coupon</h3>
+            <p>A coupon attracts coupon hunters. An offer built around a full bathroom, a generator, or a new driveway attracts the homeowner who already wants that job done.</p>
+          </li>
+          <li class="sl-wide">
+            <div class="sl-tag">Nobody on your side chases a lead</div>
+            <h3>Shared leads go to four shops. Ours get qualified, called, and booked for you.</h3>
+            <p>Every lead answers a short page built around what your best customers have in common. Then our setter team calls them within minutes, qualifies them again by phone, and books the appointment straight onto your calendar. You show up to the estimate.</p>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- ============ HOW IT WORKS ============ -->
+    <div class="sl-blk" id="how">
+      <div>
+        <div class="sl-pre">How it works</div>
+        <h2>The system, in three steps</h2>
+        <p class="sl-lead">You stay on job sites. We handle scripting, casting, filming, editing, the page, the ad account, the budget, the follow-up calls, and the booking.</p>
+        <div class="sl-art"><svg viewBox="0 0 190 96" role="img" aria-label="A phone playing a video"><rect x="4" y="4" width="50" height="88" rx="6"/><path class="g" d="M21 34v28l22-14z"/></svg></div>
+      </div>
+      <div>
+      <ol class="sl-steps">
+        <li>
+          <div class="sl-sn">1</div>
+          <div><div class="sl-tag">15 videos in 21 days</div><h3>Five videos a week, each one built off the winners</h3></div>
+          <p>Week one, five videos: a real woman 35 to 55 recommends your business on camera the way a neighbor would. Week two, five more built off whichever ads are winning. Week three, the same again. No AI actors, no AI voices. You never appear.</p>
+        </li>
+        <li>
+          <div class="sl-sn">2</div>
+          <div><div class="sl-tag">Your area, exclusively</div><h3>Ads run only where you work, one company per trade</h3></div>
+          <p>The ads reach homeowners in your service area and nowhere else. We do not run your competitor. Whoever locks the area first keeps it.</p>
+        </li>
+        <li>
+          <div class="sl-sn">3</div>
+          <div><div class="sl-tag">Qualified, called, booked</div><h3>Appointments land on your calendar</h3></div>
+          <p>Every lead goes through a page built around the job, the home, and the timing. Our team calls them within minutes and books the appointment on your calendar with reminders to both sides. You get a text and email the moment each lead comes in.</p>
+        </li>
+      </ol>
+      <div class="sl-get">
+        <div class="sl-lab">The guarantee</div>
+        <div class="sl-big">10 leads in the 21 days after your ads launch, in writing.</div>
+        <p>Money back for every lead we're short. A lead is a real name and phone number from someone in your service area who responded to the ad and filled out the form. Wrong numbers and out-of-area leads don't count toward your 10.</p>
+      </div>
+      </div>
+      <div class="sl-flow">
+        <h3>What happens to every lead</h3>
+        <ol>
+          <li><div class="sl-ic"><svg viewBox="0 0 48 48" width="48" height="48" aria-hidden="true"><rect x="14" y="4" width="20" height="40" rx="3"/><path class="g" d="M21 17v14l11-7z"/><path d="M21 40h6"/></svg></div><div><div class="sl-ft">A homeowner sees the video</div><p>A real homeowner recommends you on Facebook and Instagram, only in your service area.</p></div></li>
+          <li><div class="sl-ic"><svg viewBox="0 0 48 48" width="48" height="48" aria-hidden="true"><rect x="9" y="5" width="30" height="38" rx="2"/><path d="M15 14h4M23 14h10M15 22h4M23 22h10"/><path class="go" d="M15 31l3 3 6-7"/><path d="M28 32h5"/></svg></div><div><div class="sl-ft">They answer a short page</div><p>Project, home, timing, ZIP.</p></div></li>
+          <li><div class="sl-ic"><svg viewBox="0 0 48 48" width="48" height="48" aria-hidden="true"><path d="M13 7h7l3 9-5 3c2 5 6 9 11 11l3-5 9 3v7c0 2-2 3-4 3C20 38 10 28 9 11c0-2 2-4 4-4z"/><path class="go" d="M30 6a12 12 0 0 1 12 12M30 12a6 6 0 0 1 6 6"/></svg></div><div><div class="sl-ft">We call within minutes</div><p>Our setter team qualifies them again by phone.</p></div></li>
+          <li><div class="sl-ic"><svg viewBox="0 0 48 48" width="48" height="48" aria-hidden="true"><rect x="7" y="10" width="34" height="32" rx="2"/><path d="M7 19h34M15 6v8M33 6v8"/><path class="go" d="M17 30l5 5 9-10"/></svg></div><div><div class="sl-ft">It lands on your calendar</div><p>Booked, with reminders to both sides. You get a text and an email.</p></div></li>
+          <li><div class="sl-ic"><svg viewBox="0 0 48 48" width="48" height="48" aria-hidden="true"><path d="M5 24L24 7l19 17"/><path d="M11 20v22h26V20"/><rect class="g" x="20" y="29" width="8" height="13"/></svg></div><div><div class="sl-ft">You show up to the estimate</div><p>Close the sale. Run the job.</p></div></li>
+        </ol>
+      </div>
+    </div>
+
+    <!-- ============ EVERYTHING YOU GET ============ -->
+    <div class="sl-blk" id="get">
+      <div>
+        <div class="sl-pre">The full system</div>
+        <h2>Everything you get</h2>
+        <p class="sl-lead">All of it done for you. Your part is showing up to the estimates.</p>
+        <div class="sl-art"><svg viewBox="0 0 190 104" role="img" aria-label="A checklist"><rect x="4" y="14" width="78" height="86" rx="6"/><rect class="g" x="26" y="4" width="34" height="18" rx="4"/><path d="M20 44h46M20 60h46"/><path class="go" d="M22 78l8 8 14-16"/></svg></div>
+      </div>
+      <div class="sl-stackg">
+        <div>
+          <h3>The offer system</h3>
+          <ul>
+            <li>An offer built from what your own customers say in your reviews</li>
+            <li>A targeting plan for the job you want more of and your ZIP codes</li>
+            <li>A teardown of every competitor ad in your area, and where the gap is</li>
+            <li>Protected territory: one company per trade per area</li>
+          </ul>
+        </div>
+        <div class="sl-dark">
+          <h3>Videos, filmed for you</h3>
+          <ul>
+            <li>Referral-style scripts you approve by text</li>
+            <li>Video ads filmed by our team of creators. No AI actors, no AI voices</li>
+            <li>Edited with your existing project photos. Nobody from your company on camera</li>
+            <li>Before-and-after image ads alongside the videos</li>
+            <li>New videos built off the winners every week</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Ads, managed for you</h3>
+          <ul>
+            <li>Facebook and Instagram campaign built, launched and managed by us</li>
+            <li>Runs under your page, only to homeowners in your ZIP codes</li>
+            <li>Business Manager set up with you. We never need your passwords</li>
+          </ul>
+        </div>
+        <div>
+          <h3>The lead system</h3>
+          <ul>
+            <li>A qualifying page that filters out renters and out-of-area homeowners</li>
+            <li>A text and email alert for every lead</li>
+            <li>CRM login, with every lead yours to export</li>
+            <li>Angi, Houzz and website leads routed into the same list</li>
+            <li>Booking calendar and a weekly report</li>
+          </ul>
+        </div>
+        <div>
+          <h3>The guarantee</h3>
+          <ul>
+            <li>10 exclusive, qualified leads in the 21 days after your ads launch, in writing</li>
+            <li>Money back for every lead we're short</li>
+            <li>Your leads go to you and no other contractor</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Day 21 and after</h3>
+          <ul>
+            <li>Results review with Ben: every lead and the plan from here</li>
+            <li>Optional: follow-up on every open quote until the homeowner says yes or no</li>
+            <li>Optional: past-customer offers and testimonial videos</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="sl-go2 sl-solo"><a class="sl-btn" href="#book">Book a Call</a><span>30 minutes. Your best job, your ZIP codes, your kickoff date.</span></div>
+
+    <!-- ============ TESTIMONIAL VIDEOS (offer section) ============ -->
+    <style>
+      #slsite .sl-tv-do p + p { margin-top: 12px; }
+      #slsite .sl-tv-use { display: grid; grid-template-columns: 1fr 1fr; gap: 0 40px; margin-top: 20px; }
+      #slsite .sl-tv-use li { padding: 20px 0; border-top: 1px solid var(--line); }
+      #slsite .sl-tv-use li:nth-child(-n+2) { border-top: 2px solid var(--navy); }
+      #slsite .sl-tv-use h3 { font-weight: 700; font-size: 24px; line-height: 1.25; margin-bottom: 6px; }
+      #slsite .sl-tv-use p { font-size: 19px; color: var(--slate); }
+      #slsite .sl-tv-offer { margin-top: 34px; font-weight: 600; }
+      #slsite .sl-tv-offer + .sl-go2 { margin-top: 18px; }
+      #slsite .sl-tv-link { font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+      #slsite .sl-tv-after { margin-top: 18px; font-size: 19px; color: var(--slate); }
+      @media (max-width: 1180px) { #slsite .sl-links a.sl-tv-nav { display: none; } }
+      @media (max-width: 640px) {
+        #slsite .sl-tv-use { grid-template-columns: 1fr; }
+        #slsite .sl-tv-use li:nth-child(2) { border-top: 1px solid var(--line); }
+      }
+    </style>
+    <div class="sl-blk" id="testimonial-videos">
+      <div>
+        <div class="sl-pre">Testimonial videos</div>
+        <h2>A referral, captured on camera</h2>
+        <p class="sl-lead">Your happy customers tell the story. We film it, edit it, and show the job before and after.</p>
+        <div class="sl-art"><svg viewBox="0 0 190 96" role="img" aria-label="A customer on video"><rect x="4" y="4" width="120" height="88" rx="6"/><circle cx="64" cy="38" r="14"/><path d="M38 82c0-16 12-24 26-24s26 8 26 24"/><rect class="g" x="136" y="10" width="50" height="34" rx="6"/><path d="M148 44l-6 12 18-12"/></svg></div>
+      </div>
+      <div>
+        <p class="sl-intro">Your best jobs probably come from referrals and word of mouth. The trouble is every homeowner who hasn't heard about you from someone they know.</p>
+        <ul class="sl-why">
+          <li>
+            <div class="sl-tag">Strangers shop on price</div>
+            <h3>Referrals close. Strangers pick the cheaper bid.</h3>
+            <p>A homeowner with three bids doesn't know any of you. Nobody has vouched for your work, so they compare the one thing they can: the price.</p>
+          </li>
+          <li>
+            <div class="sl-tag">Reviews only go so far</div>
+            <h3>Your best praise is a few lines of text</h3>
+            <p>Every homeowner checks reviews before they hire. A written review is a few lines from a stranger. They can't see the customer, hear them, or see the job.</p>
+          </li>
+          <li class="sl-wide">
+            <div class="sl-tag">It never gets done</div>
+            <h3>Most contractors don't have a single testimonial video</h3>
+            <p>Asking a customer feels awkward. Setting up the interview and the edit takes time you don't have. So your happiest customers stay quiet, and the next homeowner never hears from them.</p>
+          </li>
+        </ul>
+        <div class="sl-get sl-tv-do">
+          <div class="sl-lab">What we do</div>
+          <div class="sl-big">Their story. Your project, before and after.</div>
+          <p>We interview your happy customers over Zoom or in person. We edit their stories into short testimonial videos that also feature footage of the project, before and after.</p>
+          <p>We handle the scheduling, the interview and the edit. Your customer is on camera for about 10 to 15 minutes, answering a few easy questions: what it looked like before, what it was like working with you, and how it turned out.</p>
+        </div>
+        <h3 class="sl-sub3">Where the videos go to work</h3>
+        <ul class="sl-tv-use">
+          <li>
+            <h3>Your website and Google profile</h3>
+            <p>The first places a homeowner checks. Now they see a real customer and a real job.</p>
+          </li>
+          <li>
+            <h3>Before the estimate</h3>
+            <p>Send one ahead of your visit or with your quote. The homeowner hears from a customer before they compare prices.</p>
+          </li>
+          <li>
+            <h3>Your ads</h3>
+            <p>A real customer telling a real story is a video you can run as an ad when you're ready.</p>
+          </li>
+          <li>
+            <h3>Facebook, Instagram and TikTok</h3>
+            <p>These videos also give you something new to post on your social pages.</p>
+          </li>
+        </ul>
+        <p class="sl-tv-offer">Book a call and we'll give you a free testimonial strategy: who to pick, what to say, how to set up the shoot and how to edit it.</p>
+        <div class="sl-go2"><a class="sl-btn" href="#book">Book a Call</a><span><a class="sl-tv-link" href="https://youtube.com/shorts/gmocR8EglxM" target="_blank" rel="noopener">Watch one we made for a general contractor</a></span></div>
+        <p class="sl-tv-after">Then see what owners say about working with us in the videos below.</p>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ============ TESTIMONIALS ============ -->
+  <div class="sl-said">
+    <div class="sl-in">
+      <div class="sl-pre">Client testimonials</div>
+      <h2>Owners who took the leap</h2>
+      <div class="sl-feat">
+        <div class="sl-t sl-big" id="justin">
+          <div class="sl-frame"><button class="sl-ytp" type="button" data-id="ydTtkaTUVk4" data-title="Justin Orellana, JCS Electrical, Spotlight Locally testimonial" aria-label="Play video: Justin Orellana, JCS Electrical, Spotlight Locally testimonial"><img src="https://i.ytimg.com/vi/ydTtkaTUVk4/hqdefault.jpg" alt="Justin Orellana of JCS Electrical, video testimonial for Spotlight Locally" width="480" height="360" loading="lazy" decoding="async"><span></span></button></div>
+          <div>
+            <div class="sl-q">"I started working with Ben about 36 days ago. We've had 46 leads come in, booked six appointments for a total estimate of $72,000 in quotes that we send out."</div>
+            <div class="sl-q2">"He knows exactly how to speak to your client. Really goes in depth on the psychology of the client, what they're looking for, pain points. I would highly recommend Ben to help you with all your marketing needs."</div>
+            <div class="sl-a">Justin Orellana <span>Owner, JCS Electrical</span><span>Woodinville, WA</span></div>
+            <div class="sl-tn">Recorded at $72,000 in quotes. More quotes went out after filming; the campaign total is $113,000.</div>
+            <a class="sl-watch" href="https://www.youtube.com/watch?v=ydTtkaTUVk4" target="_blank" rel="noopener">Watch on YouTube</a>
+          </div>
+        </div>
+      </div>
+      <h3 class="sl-sub3">What it's like to work with us</h3>
+      <div class="sl-tgrid">
+
+        <div class="sl-t">
+          <div class="sl-frame"><button class="sl-ytp" type="button" data-id="k0zt7GbXZt4" data-title="Tony Trowbridge, Mindful Construction, Spotlight Locally testimonial" aria-label="Play video: Tony Trowbridge, Mindful Construction, Spotlight Locally testimonial"><img src="https://i.ytimg.com/vi/k0zt7GbXZt4/hqdefault.jpg" alt="Tony Trowbridge of Mindful Construction, video testimonial for Spotlight Locally" width="480" height="360" loading="lazy" decoding="async"><span></span></button></div>
+          <div>
+            <div class="sl-q">"Definitely. You made it really easy. We love the output. We love the finished product."</div>
+            <div class="sl-q2">"Do it. It's a video age that we're in. If you're not doing it, your competition is and they're going to eat your lunch."</div>
+            <div class="sl-a">Tony Trowbridge <span>Co-Owner, Mindful Construction</span><span>Design-Build Construction Firm</span></div>
+            <a class="sl-watch" href="https://youtube.com/shorts/k0zt7GbXZt4" target="_blank" rel="noopener">Watch on YouTube</a>
+          </div>
+        </div>
+
+        <div class="sl-t">
+          <div class="sl-frame"><button class="sl-ytp" type="button" data-id="A-odVzUEkJg" data-title="Brannon, Odyssey Builders, Spotlight Locally testimonial" aria-label="Play video: Brannon, Odyssey Builders, Spotlight Locally testimonial"><img src="https://i.ytimg.com/vi/A-odVzUEkJg/hqdefault.jpg" alt="Brannon of Odyssey Builders, video testimonial for Spotlight Locally" width="480" height="360" loading="lazy" decoding="async"><span></span></button></div>
+          <div>
+            <div class="sl-q">"I would definitely recommend Spotlight Locally. You and your team understand what we're trying to do as entrepreneurs in our local community."</div>
+            <div class="sl-q2">"I don't like to be in videos and it takes a lot more time than I feel like I have to give to it. The first finished video I thought was really good. Don't wait. Giselle and Ben make it easy."</div>
+            <div class="sl-a">Brannon <span>Owner, Odyssey Builders</span><span>General Contractor</span></div>
+            <a class="sl-watch" href="https://www.youtube.com/watch?v=A-odVzUEkJg" target="_blank" rel="noopener">Watch on YouTube</a>
+          </div>
+        </div>
+
+        <div class="sl-t">
+          <div class="sl-frame"><button class="sl-ytp" type="button" data-id="iujcHzbCyUc" data-title="Jesus and Faviola, JD General Construction, Spotlight Locally testimonial" aria-label="Play video: Jesus and Faviola, JD General Construction, Spotlight Locally testimonial"><img src="https://i.ytimg.com/vi/iujcHzbCyUc/hqdefault.jpg" alt="Jesus and Faviola of JD General Construction, video testimonial for Spotlight Locally" width="480" height="360" loading="lazy" decoding="async"><span></span></button></div>
+          <div>
+            <div class="sl-q">"Once I saw the video I was like wow, I didn't know we can do that. It was amazing. 10 out of 10."</div>
+            <div class="sl-q2">"I was super afraid to speak on camera and you make it so easy on us. It's having a lot of views, our video, on social media. You guys are great. Give it a try."</div>
+            <div class="sl-a">Jesus &amp; Faviola <span>Owners, JD General Construction</span></div>
+            <a class="sl-watch" href="https://www.youtube.com/watch?v=iujcHzbCyUc" target="_blank" rel="noopener">Watch on YouTube</a>
+          </div>
+        </div>
+
+      </div>
+      <div class="sl-go2"><a class="sl-btn" href="#book">Book a Call</a></div>
+      <div class="sl-yt">
+        <a href="https://youtube.com/@spotlightlocally" target="_blank" rel="noopener">Watch the videos we make with local business owners on YouTube</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ TEAM ============ -->
+  <div class="sl-in">
+    <div class="sl-team" id="team">
+      <div class="sl-pre">Who you work with</div>
+      <h2>The team</h2>
+      <p class="sl-lead sl-why2">We were raised by small business owners: a math tutor in Kirkland and a CPA who pulled all-nighters during tax season. Local for life: Ben was born and raised in Kirkland, and Giselle has lived in Washington since 2009.</p>
+      <p class="sl-mis2">Our mission is to shine the spotlight on the best businesses in our community and keep money out of big private equity companies.</p>
+      <div class="sl-duo">
+        <div class="sl-p">
+          <img class="sl-me" src="https://files.leadconnectorhq.com/file/6afd559777a01e46226f971c/ben-baxter-headshot.webp" alt="Ben Baxter" width="120" height="120" loading="lazy" decoding="async">
+          <div>
+            <div class="sl-pn">Ben Baxter</div>
+            <div class="sl-pr">Founder. Runs your ads.</div>
+            <p>Ben runs the ad account, the targeting, and the daily budget, and builds the page that qualifies every lead.</p>
+          </div>
+        </div>
+        <div class="sl-p">
+          <img class="sl-me" src="https://files.leadconnectorhq.com/file/6afd61ee7c3b573a62c693ba/giselle-loayza-headshot-3.webp" alt="Giselle Loayza" width="120" height="120" loading="lazy" decoding="async">
+          <div>
+            <div class="sl-pn">Giselle Loayza</div>
+            <div class="sl-pr">Creative Director. Leads your filming.</div>
+            <p>Giselle manages our team of female creators, leads the filming of the videos, and brings relentlessly positive energy to every scene. Ads from her and her creator team have generated more than $235,000 in quoted work for home service businesses.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ TRACK RECORD ============ -->
+  <div class="sl-in">
+    <div class="sl-blk">
+      <div>
+        <div class="sl-pre">The operator behind Spotlight Locally</div>
+        <h2>The person running your ads has run $2.5M a month</h2>
+        <p class="sl-lead">Ben Baxter, founder of Spotlight Locally, spent a decade managing $10M in paid ads across 35 industries for brands with millions of followers and seven-figure budgets. Every one of them paid for one thing: customers at a cost that made money. That is the only skill that matters.</p>
+        <div class="sl-art"><svg viewBox="0 0 190 92" role="img" aria-label="Rising results"><path d="M4 88h126"/><rect x="14" y="62" width="20" height="26"/><rect x="44" y="46" width="20" height="42"/><rect x="74" y="28" width="20" height="60"/><rect class="g" x="104" y="6" width="20" height="82"/></svg></div>
+      </div>
+      <ul class="sl-cases">
+        <li>
+          <img src="https://assets.cdn.filesafe.space/ThhrZ9x7zKN4wDXIJi6X/media/6a9c8c019fa5199bb34a24c5.jpg" alt="Lee Weiland, Pacific Rim Athletics" loading="lazy">
+          <div><div class="sl-who">Pacific Rim Athletics</div><div class="sl-cat">Local Gym / YouTube Ads</div></div>
+          <div>
+            <div class="sl-big">$600K to $2M a Year</div>
+            <div class="sl-anchor">A local business, like yours</div>
+            <div class="sl-desc">Revenue tripled in 18 months and the cost per lead held steady for three years straight. The closest thing on this page to a contractor: one owner, one market, and ads that kept working.</div>
+          </div>
+        </li>
+        <li>
+          <img src="https://files.leadconnectorhq.com/file/6afd587fa30b968e3f0cdc82/kachava-logo-120.webp" alt="Ka'Chava logo" loading="lazy">
+          <div><div class="sl-who">Ka'Chava</div><div class="sl-cat">8-Figure DTC / Google Ads</div></div>
+          <div>
+            <div class="sl-big">+50% YoY Q4</div>
+            <div class="sl-anchor">Seven-figure monthly budgets, national brand</div>
+            <div class="sl-desc">Record quarter managing $2.5M a month across Google, YouTube, and Performance Max. When the spend is that large, sloppy targeting costs real money. The discipline carries down to $150 a day.</div>
+          </div>
+        </li>
+        <li>
+          <img src="https://assets.cdn.filesafe.space/ThhrZ9x7zKN4wDXIJi6X/media/6a9c8c01e29b3baf97d8dcc2.jpg" alt="Wagr logo" loading="lazy">
+          <div><div class="sl-who">Wagr</div><div class="sl-cat">Sports Betting App</div></div>
+          <div>
+            <div class="sl-big">250% Over Target</div>
+            <div class="sl-anchor">Venture-backed, acquired by Yahoo in 2023</div>
+            <div class="sl-desc">Beat the user acquisition goal by 250% at costs 40% under target, and the numbers helped get the company acquired. Hitting a lead target under budget is the whole job.</div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ============ FAQ ============ -->
+  <div class="sl-in">
+    <div class="sl-blk" id="faq">
+      <div>
+        <div class="sl-pre">Questions</div>
+        <h2>What owners ask us</h2>
+      </div>
+      <div class="sl-faqs">
+        <details><summary>Do I have to film anything or go on camera?</summary><p>No. Our team of creators handles the filming, start to finish. Pacific Coast never went on camera or filmed new footage.</p></details>
+        <details><summary>Are the leads shared with other contractors?</summary><p>No. They come from your own ads and your own page. We work with one company per trade per area, and you pick your protected ZIP codes.</p></details>
+        <details><summary>What if you don't bring in 10 leads?</summary><p>It's guaranteed in writing: 10 leads in the 21 days after your ads launch, money back for every lead we're short. A lead is a real name and phone number from someone in your service area.</p></details>
+        <details><summary>How much of my time does it take?</summary><p>A kickoff call in setup week, then showing up to the estimates. We handle the videos, ads, page and lead alerts.</p></details>
+        <details><summary>What happens after the 21 days?</summary><p>No long-term contract. If you like the results, we keep going.</p></details>
+        <details><summary>What does it cost?</summary><p>It depends on the job and your area. We walk through it on the 30-minute call.</p></details>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ FINAL CTA ============ -->
+  <div class="sl-cta" id="book">
+    <div class="sl-in">
+      <div class="sl-pre">Next step</div>
+      <h2>10 exclusive &amp; qualified leads for your best jobs. Guaranteed.</h2>
+      <p class="sl-kick">In 21 days or less.</p>
+      <p class="sl-say">Grab a time below. On a 30 minute Video to Lead Playbook Call we'll show you how the system works and what it would look like for your business: your best job, your ZIP codes, and your kickoff date.</p>
+      <div class="sl-cal">
+        <iframe src="https://go.spotlightlocally.com/widget/booking/BcY86EmOLEwe1faurJzx" allow="payment" style="width:100%;border:none;overflow:hidden;min-height:1150px" scrolling="no" id="BcY86EmOLEwe1faurJzx_1790216403669" title="Book a strategy call"></iframe>
+      </div>
+      <script src="https://go.spotlightlocally.com/js/form_embed.js" type="text/javascript"></script>
+    </div>
+  </div>
+
+  <div class="sl-foot">
+    <div class="sl-in">
+      <div class="sl-id"><img src="https://assets.cdn.filesafe.space/ThhrZ9x7zKN4wDXIJi6X/media/6a9c8b8bff1a50b732266090.png" alt="Spotlight Locally logo" width="56" height="56">Spotlight Locally</div>
+      <div class="sl-g">
+        <a href="mailto:hello@spotlightlocally.com">hello@spotlightlocally.com</a>
+        <a href="https://youtube.com/@spotlightlocally" target="_blank" rel="noopener">youtube.com/@spotlightlocally</a>
+        <a href="/blog">Blog: contractor marketing guides</a>
+      </div>
+    </div>
+  </div>
+
+<script>
+(function(){
+  var b=document.querySelectorAll('#slsite .sl-ytp');
+  for(var i=0;i<b.length;i++){b[i].addEventListener('click',function(){
+    var f=document.createElement('iframe');
+    f.src='https://www.youtube.com/embed/'+this.getAttribute('data-id')+'?autoplay=1&rel=0';
+    f.title=this.getAttribute('data-title');
+    f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+    f.setAttribute('allowfullscreen','');
+    this.parentNode.replaceChild(f,this);
+  });}
+})();
+</script>
+</div>
+</body></html>
