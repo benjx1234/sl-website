@@ -1,0 +1,675 @@
+<!-- Spotlight Locally: Testimonial Videos page v1, approved by Ben 2026-12-15 ("page looks good publish it"). Copy by Fable. Loaded into the GHL page /testimonial-videos by loader-testimonial-videos.html. -->
+<script>
+(function(){
+  document.title = "Testimonial Videos for Home Service Contractors | Spotlight Locally";
+  function meta(attr, key, val){ var m=document.head.querySelector('meta['+attr+'="'+key+'"]'); if(!m){m=document.createElement('meta');m.setAttribute(attr,key);document.head.appendChild(m);} m.setAttribute('content',val); }
+  meta('name','description',"95% of businesses don't have testimonial videos. Our videographer films your happy customers in person. We edit short videos that show the project before and after.");
+  meta('property','og:title',"Testimonial Videos for Home Service Contractors | Spotlight Locally");
+  meta('property','og:description',"95% of businesses don't have testimonial videos. Our videographer films your happy customers in person. We edit short videos that show the project before and after.");
+  if(!document.head.querySelector('link[rel="canonical"]')){var c=document.createElement('link');c.rel='canonical';c.href='https://spotlightlocally.com/testimonial-videos';document.head.appendChild(c);}
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  /* page shell: lets this block run edge to edge inside GHL. Carried over from the old stylesheet so that sheet can be deleted. */
+  html, body { margin: 0 !important; padding: 0 !important; overflow-x: hidden; }
+  .c-section, .c-wrapper, .c-row, .c-column, .inner, .widget-container, .c-custom-code, .custom-code, .hl_page-preview--content { padding: 0 !important; margin: 0 auto !important; max-width: 100% !important; width: 100% !important; overflow: visible !important; }
+  #slsite, #slsite * { box-sizing: border-box; margin: 0; padding: 0; }
+  #slsite {
+    --navy: #1f2a44; --gold: #f2b632; --paper: #ffffff; --mist: #eef1f6; --slate: #4a5568; --line: #cfd6e2; --fog: #c5cee0;
+    --cond: "Barlow Condensed", "Arial Narrow", Arial, sans-serif;
+    font-family: "Barlow", Arial, sans-serif; color: var(--navy); background: var(--paper); width: 100%; font-size: 21px; line-height: 1.5;
+  }
+  #slsite .sl-in { max-width: 1120px; margin: 0 auto; padding: 0 40px; }
+  #slsite a { color: inherit; text-decoration: none; }
+  #slsite ul, #slsite ol { list-style: none; }
+  #slsite img { max-width: 100%; }
+  /* the old page stylesheet styles bare h1, h2, h3: pin ours */
+  #slsite h1, #slsite h2, #slsite h3 { font-family: inherit; letter-spacing: normal; text-transform: none; }
+  #slsite a:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+  #slsite .sl-btn { display: inline-block; background: var(--gold); color: var(--navy); font-weight: 700; font-size: 23px; line-height: 1.2; padding: 18px 44px; border-radius: 2px; white-space: nowrap; }
+  #slsite .sl-btn:hover { background: #ffc94f; }
+  #slsite .sl-pre { font-size: 18px; font-weight: 600; color: var(--slate); margin-bottom: 8px; }
+  #slsite h2 { font-family: var(--cond); font-weight: 700; font-size: 46px; line-height: 1.02; letter-spacing: -0.005em; }
+  #slsite .sl-lead { color: var(--slate); margin-top: 14px; font-size: 20px; }
+
+  /* hero */
+  #slsite .sl-hero { color: #fff; background: linear-gradient(to bottom, var(--navy) 0, var(--navy) calc(100% - 64px), var(--paper) calc(100% - 64px)); padding-top: 28px; }
+  #slsite .sl-top { display: flex; justify-content: space-between; align-items: center; gap: 16px; font-size: 18px; font-weight: 600; }
+  #slsite .sl-brand { display: flex; align-items: center; gap: 12px; font-size: 20px; }
+  #slsite .sl-mark { width: 40px; height: 40px; border-radius: 50%; border: 2px solid var(--gold); display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 700; flex: none; }
+  #slsite .sl-top .sl-for { color: var(--fog); text-align: right; }
+  #slsite .sl-hero h1 { font-family: var(--cond); font-weight: 700; font-size: 92px; line-height: 0.96; letter-spacing: -0.01em; max-width: 980px; margin-top: 60px; }
+  #slsite .sl-hero .sl-kick { font-family: var(--cond); font-weight: 600; font-size: 44px; line-height: 1; margin-top: 14px; }
+  #slsite .sl-hero .sl-sub { font-size: 24px; color: var(--fog); max-width: 720px; margin-top: 28px; }
+  #slsite .sl-hero .sl-act { display: flex; align-items: center; gap: 24px; margin-top: 30px; }
+  #slsite .sl-hero .sl-note { font-size: 18px; color: var(--fog); max-width: 430px; line-height: 1.4; }
+
+  /* job ticket */
+  #slsite .sl-ticket { margin-top: 52px; background: var(--paper); color: var(--navy); border: 1px solid var(--line); border-top: 6px solid var(--gold); display: grid; grid-template-columns: 1.6fr 0.7fr 1.1fr 1fr; }
+  #slsite .sl-ticket > div { padding: 20px 26px 22px; border-left: 1px solid var(--line); display: flex; flex-direction: column; justify-content: space-between; }
+  #slsite .sl-ticket > div:first-child { border-left: 0; }
+  #slsite .sl-ticket > div:first-child { justify-content: flex-start; }
+  #slsite .sl-ticket .sl-lab { font-size: 17px; font-weight: 600; color: var(--slate); }
+  #slsite .sl-ticket .sl-name { font-family: var(--cond); font-weight: 700; font-size: 34px; line-height: 1.05; margin-top: 4px; }
+  #slsite .sl-ticket .sl-job { font-size: 19px; margin-top: 4px; }
+  #slsite .sl-ticket .sl-n { font-family: var(--cond); font-weight: 700; font-size: 62px; line-height: 0.95; margin-top: 2px; }
+
+  #slsite .sl-trades { display: grid; grid-template-columns: repeat(4, 1fr); align-items: start; gap: 12px 24px; padding: 30px 0 0; font-size: 18px; color: var(--slate); }
+  #slsite .sl-trades li { padding-left: 14px; border-left: 2px solid var(--gold); line-height: 1.3; }
+  @media (max-width: 640px) { #slsite .sl-trades { grid-template-columns: 1fr 1fr; gap: 10px 16px; padding-top: 22px; font-size: 17px; } }
+
+  /* navy case band */
+  #slsite .sl-case { background: var(--navy); color: #fff; padding: 76px 0 80px; margin-top: 64px; }
+  #slsite .sl-case .sl-in { display: grid; grid-template-columns: 1fr 280px; gap: 80px; align-items: center; }
+  #slsite .sl-case .sl-pre { color: var(--fog); }
+  #slsite .sl-case h2 { font-size: 60px; margin-bottom: 20px; }
+  #slsite .sl-case p { color: var(--fog); max-width: 58ch; }
+  #slsite .sl-case figure img { display: block; width: 100%; height: auto; border-radius: 4px; }
+  #slsite .sl-case figcaption { margin-top: 12px; font-size: 18px; color: var(--fog); }
+
+  /* body blocks: heading in a left rail, content on the right */
+  #slsite .sl-blk { display: grid; grid-template-columns: 300px 1fr; gap: 64px; padding: 72px 0; border-top: 1px solid var(--line); }
+  #slsite .sl-blk.sl-first { border-top: 0; }
+  #slsite .sl-blk p { max-width: 62ch; }
+
+  /* results rows */
+  #slsite .sl-rrow { display: grid; grid-template-columns: 1.3fr 0.6fr 0.9fr 0.9fr; gap: 0 20px; align-items: end; padding: 22px 0 6px; border-top: 2px solid var(--navy); }
+  #slsite .sl-rrow .sl-who { align-self: start; }
+  #slsite .sl-rrow .sl-who img { display: block; max-height: 40px; max-width: 140px; width: auto; height: auto; margin-bottom: 10px; }
+  #slsite .sl-rrow .sl-rc { font-weight: 700; font-size: 23px; line-height: 1.25; }
+  #slsite .sl-rrow .sl-rt { font-size: 18px; color: var(--slate); }
+  #slsite .sl-rrow .sl-n { font-family: var(--cond); font-weight: 700; font-size: 46px; line-height: 0.95; }
+  #slsite .sl-rrow .sl-l { font-size: 18px; color: var(--slate); line-height: 1.3; margin-top: 2px; }
+  #slsite .sl-rnote { font-size: 19px; padding: 8px 0 22px; }
+  #slsite .sl-blk p.sl-fine { font-size: 17px; color: var(--slate); border-top: 1px solid var(--line); padding-top: 14px; max-width: none; }
+
+  /* why it works */
+  #slsite .sl-why > li { padding: 26px 0; border-top: 1px solid var(--line); }
+  #slsite .sl-why > li:first-child { border-top: 2px solid var(--navy); }
+  #slsite .sl-why .sl-tag { font-size: 18px; font-weight: 600; color: var(--slate); }
+  #slsite .sl-why h3 { font-size: 28px; font-weight: 700; line-height: 1.2; margin: 4px 0 10px; max-width: 26ch; }
+  #slsite .sl-why > li.sl-wide h3 { max-width: 34ch; }
+  #slsite .sl-intro { margin-bottom: 30px; }
+
+  /* steps */
+  #slsite .sl-steps li { display: grid; grid-template-columns: 56px 250px 1fr; gap: 0 24px; padding: 26px 0; border-top: 1px solid var(--line); align-items: start; }
+  #slsite .sl-steps li:first-child { border-top: 2px solid var(--navy); }
+  #slsite .sl-steps .sl-sn { font-family: var(--cond); font-weight: 700; font-size: 60px; line-height: 0.85; }
+  #slsite .sl-steps .sl-tag { font-size: 18px; font-weight: 600; color: var(--slate); }
+  #slsite .sl-steps h3 { font-weight: 700; font-size: 24px; line-height: 1.25; margin-top: 4px; }
+
+  /* what you do */
+  #slsite .sl-split { display: grid; grid-template-columns: 1fr 1.25fr; gap: 0; border: 1px solid var(--line); }
+  #slsite .sl-split > div { padding: 28px 30px 30px; }
+  #slsite .sl-split h3 { font-family: var(--cond); font-weight: 700; font-size: 30px; line-height: 1; margin-bottom: 14px; }
+  #slsite .sl-split li { position: relative; padding: 11px 0 11px 30px; border-top: 1px solid var(--line); font-size: 20px; line-height: 1.4; }
+  #slsite .sl-split li::before { position: absolute; left: 0; top: 7px; font-size: 22px; font-weight: 700; }
+  #slsite .sl-split .sl-never li::before { content: "\00d7"; top: 4px; font-size: 26px; }
+  #slsite .sl-split .sl-handle { background: var(--navy); color: #fff; }
+  #slsite .sl-split .sl-handle li { border-top-color: #3d4a6b; }
+  #slsite .sl-split .sl-handle li::before { content: "\2713"; color: var(--gold); font-size: 18px; top: 11px; }
+
+  /* testimonials */
+  #slsite .sl-said { background: var(--mist); padding: 76px 0 72px; }
+  #slsite .sl-tgrid { display: grid; grid-template-columns: 1fr 1fr; gap: 56px 56px; margin-top: 36px; }
+  #slsite .sl-t { display: grid; grid-template-columns: 200px 1fr; gap: 0 28px; align-items: start; scroll-margin-top: 24px; }
+  #slsite .sl-frame { position: relative; aspect-ratio: 9 / 16; background: #000; border-radius: 4px; overflow: hidden; }
+  #slsite .sl-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  #slsite .sl-t .sl-q { font-size: 23px; font-weight: 600; line-height: 1.35; }
+  #slsite .sl-t .sl-q2 { font-size: 19px; color: var(--slate); margin-top: 12px; }
+  #slsite .sl-t .sl-a { margin-top: 16px; padding-top: 12px; border-top: 2px solid var(--navy); font-weight: 700; font-size: 19px; line-height: 1.35; }
+  #slsite .sl-t .sl-a span { display: block; font-weight: 400; color: var(--slate); }
+  #slsite .sl-t .sl-tn { font-size: 17px; color: var(--slate); margin-top: 8px; }
+  #slsite .sl-t .sl-watch, #slsite .sl-yt a, #slsite .sl-foot a { text-decoration: underline; text-underline-offset: 3px; }
+  #slsite .sl-t .sl-watch { display: inline-block; margin-top: 10px; font-size: 18px; font-weight: 600; }
+  #slsite .sl-yt { margin-top: 44px; font-weight: 600; }
+
+  /* track record */
+  #slsite .sl-cases li { display: grid; grid-template-columns: 60px 190px 1fr; gap: 0 22px; padding: 24px 0; border-top: 1px solid var(--line); align-items: start; }
+  #slsite .sl-cases li:first-child { border-top: 2px solid var(--navy); }
+  #slsite .sl-cases img { width: 60px; height: 60px; border-radius: 50%; object-fit: cover; display: block; background: var(--mist); }
+  #slsite .sl-cases .sl-who { font-weight: 700; font-size: 23px; line-height: 1.2; }
+  #slsite .sl-cases .sl-cat { font-size: 18px; color: var(--slate); margin-top: 2px; }
+  #slsite .sl-cases .sl-big { font-family: var(--cond); font-weight: 700; font-size: 38px; line-height: 1; }
+  #slsite .sl-cases .sl-anchor { font-size: 18px; font-weight: 600; color: var(--slate); margin: 4px 0 8px; }
+  #slsite .sl-cases .sl-desc { font-size: 19px; }
+
+  /* final cta + footer */
+  #slsite .sl-cta { background: var(--navy); color: #fff; padding: 84px 0 72px; scroll-margin-top: 0; }
+  #slsite .sl-cta .sl-pre { color: var(--fog); }
+  #slsite .sl-cta h2 { font-size: 84px; line-height: 0.96; max-width: 980px; }
+  #slsite .sl-cta .sl-kick { font-family: var(--cond); font-weight: 600; font-size: 40px; line-height: 1; margin-top: 12px; }
+  #slsite .sl-cta p.sl-say { color: var(--fog); max-width: 62ch; margin-top: 24px; }
+  #slsite .sl-cal { background: var(--paper); margin-top: 40px; border-top: 6px solid var(--gold); padding: 8px; }
+  #slsite .sl-foot { padding: 30px 0 38px; font-size: 18px; color: var(--slate); }
+  #slsite .sl-foot .sl-in { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 14px 40px; }
+  #slsite .sl-foot .sl-id { display: flex; align-items: center; gap: 14px; font-weight: 700; color: var(--navy); font-size: 20px; }
+  #slsite .sl-foot .sl-id img { width: 56px; height: 56px; display: block; }
+  #slsite .sl-foot .sl-g { display: flex; flex-wrap: wrap; gap: 4px 26px; }
+
+  @media (max-width: 960px) {
+    #slsite .sl-hero h1 { font-size: 68px; margin-top: 44px; }
+    #slsite .sl-blk { grid-template-columns: 1fr; gap: 24px; padding: 52px 0; }
+    #slsite .sl-case .sl-in { grid-template-columns: 1fr 220px; gap: 40px; }
+    #slsite .sl-case h2 { font-size: 46px; }
+    #slsite .sl-tgrid { grid-template-columns: 1fr; gap: 44px; }
+    #slsite .sl-cta h2 { font-size: 60px; }
+  }
+
+  @media (max-width: 640px) {
+    #slsite { font-size: 20px; }
+    #slsite .sl-in { padding: 0 20px; }
+    #slsite h2 { font-size: 36px; }
+    #slsite .sl-btn { display: block; text-align: center; font-size: 21px; padding: 18px 16px; }
+    #slsite .sl-hero { padding-top: 18px; background: linear-gradient(to bottom, var(--navy) 0, var(--navy) calc(100% - 48px), var(--paper) calc(100% - 48px)); }
+    #slsite .sl-top { font-size: 17px; align-items: flex-start; }
+    #slsite .sl-brand { font-size: 18px; gap: 9px; }
+    #slsite .sl-mark { width: 32px; height: 32px; font-size: 12px; }
+    #slsite .sl-top .sl-for { max-width: 180px; line-height: 1.25; }
+    #slsite .sl-hero h1 { font-size: 46px; line-height: 0.98; margin-top: 26px; }
+    #slsite .sl-hero .sl-kick { font-size: 30px; margin-top: 10px; }
+    #slsite .sl-hero .sl-sub { font-size: 20px; margin-top: 16px; }
+    #slsite .sl-hero .sl-act { flex-direction: column; align-items: stretch; gap: 12px; margin-top: 20px; }
+    #slsite .sl-hero .sl-note { max-width: none; font-size: 17px; }
+    #slsite .sl-ticket { margin-top: 30px; grid-template-columns: 0.8fr 1.1fr 1fr; }
+    #slsite .sl-ticket > div { padding: 14px 14px 16px; display: flex; flex-direction: column; justify-content: space-between; }
+    #slsite .sl-ticket > div:first-child { grid-column: 1 / -1; border-bottom: 1px solid var(--line); }
+    #slsite .sl-ticket > div:nth-child(2) { border-left: 0; }
+    #slsite .sl-ticket .sl-lab { font-size: 17px; line-height: 1.25; }
+    #slsite .sl-ticket .sl-name { font-size: 28px; }
+    #slsite .sl-ticket .sl-n { font-size: 44px; }
+    #slsite .sl-case { padding: 48px 0 52px; margin-top: 40px; }
+    #slsite .sl-case .sl-in { grid-template-columns: 1fr; gap: 30px; }
+    #slsite .sl-case h2 { font-size: 40px; margin-bottom: 14px; }
+    #slsite .sl-case figure { max-width: 240px; }
+    #slsite .sl-blk { padding: 40px 0; gap: 18px; }
+    #slsite .sl-rrow { grid-template-columns: 0.7fr 1fr 1fr; gap: 14px 12px; align-items: start; }
+    #slsite .sl-rrow .sl-who { grid-column: 1 / -1; }
+    #slsite .sl-rrow .sl-n { font-size: 38px; }
+    #slsite .sl-why h3 { font-size: 25px; }
+    #slsite .sl-steps li { grid-template-columns: 40px 1fr; gap: 6px 14px; padding: 20px 0; }
+    #slsite .sl-steps .sl-sn { font-size: 46px; grid-row: span 2; }
+    #slsite .sl-steps li p { grid-column: 2; }
+    #slsite .sl-split { grid-template-columns: 1fr; }
+    #slsite .sl-split > div { padding: 22px 20px 24px; }
+    #slsite .sl-said { padding: 44px 0 44px; }
+    #slsite .sl-tgrid { margin-top: 24px; gap: 40px; }
+    #slsite .sl-t { grid-template-columns: 1fr; }
+    #slsite .sl-t .sl-frame { width: 100%; max-width: 260px; margin-bottom: 18px; }
+    #slsite .sl-cases li { grid-template-columns: 52px 1fr; gap: 4px 14px; padding: 20px 0; }
+    #slsite .sl-cases img { width: 52px; height: 52px; grid-row: span 2; }
+    #slsite .sl-cases li > div:last-child { grid-column: 2; margin-top: 8px; }
+    #slsite .sl-cases .sl-big { font-size: 32px; }
+    #slsite .sl-cta { padding: 52px 0 44px; }
+    #slsite .sl-cta h2 { font-size: 44px; }
+    #slsite .sl-cta .sl-kick { font-size: 30px; }
+    #slsite .sl-cal { margin: 28px -12px 0; padding: 4px; }
+    #slsite .sl-foot .sl-in { flex-direction: column; align-items: flex-start; }
+  }
+  /* guarantee + mid-page buttons */
+  #slsite .sl-get { margin-top: 12px; background: var(--navy); color: #fff; padding: 30px 34px 32px; }
+  #slsite .sl-get .sl-lab { font-size: 18px; font-weight: 600; color: var(--gold); }
+  #slsite .sl-get .sl-big { font-family: var(--cond); font-weight: 700; font-size: 46px; line-height: 1; margin: 6px 0 12px; }
+  #slsite .sl-get p { color: var(--fog); }
+  #slsite .sl-go2 { display: flex; align-items: center; flex-wrap: wrap; gap: 14px 22px; margin-top: 34px; font-size: 19px; color: var(--slate); }
+  #slsite .sl-go2.sl-solo { margin: -24px 0 72px; padding-left: 364px; }
+  #slsite .sl-feat { margin-top: 36px; padding-bottom: 48px; border-bottom: 1px solid var(--line); }
+  #slsite .sl-t.sl-big { grid-template-columns: 300px 1fr; gap: 0 56px; align-items: center; }
+  #slsite .sl-t.sl-big .sl-q { font-size: 30px; line-height: 1.25; max-width: 24em; }
+  #slsite .sl-t.sl-big .sl-q2 { font-size: 21px; max-width: 34em; }
+  #slsite .sl-sub3 { font-family: var(--cond); font-weight: 700; font-size: 32px; line-height: 1; margin-top: 44px; }
+  #slsite .sl-tgrid { grid-template-columns: repeat(3, 1fr); gap: 40px; margin-top: 26px; }
+  #slsite .sl-tgrid .sl-t { grid-template-columns: 1fr; align-content: start; }
+  #slsite .sl-tgrid .sl-t .sl-frame { width: 190px; margin-bottom: 18px; }
+  #slsite .sl-yt { margin-top: 30px; }
+  @media (max-width: 960px) {
+    #slsite .sl-go2.sl-solo { padding-left: 0; margin: -8px 0 52px; }
+    #slsite .sl-tgrid { grid-template-columns: 1fr; }
+    #slsite .sl-t.sl-big { grid-template-columns: 240px 1fr; gap: 0 32px; }
+    #slsite .sl-t.sl-big .sl-q { font-size: 27px; }
+    #slsite .sl-tgrid .sl-t { grid-template-columns: 190px 1fr; }
+    #slsite .sl-tgrid .sl-t .sl-frame { margin-bottom: 0; }
+  }
+  @media (max-width: 640px) {
+    #slsite .sl-get { padding: 24px 20px 26px; }
+    #slsite .sl-get .sl-big { font-size: 36px; }
+    #slsite .sl-go2 { flex-direction: column; align-items: stretch; text-align: center; margin-top: 26px; }
+    #slsite .sl-go2.sl-solo { margin: 0 0 40px; }
+    #slsite .sl-feat { margin-top: 24px; padding-bottom: 36px; }
+    #slsite .sl-t.sl-big, #slsite .sl-tgrid .sl-t { grid-template-columns: 1fr; }
+    #slsite .sl-t.sl-big .sl-q { font-size: 25px; }
+    #slsite .sl-t.sl-big .sl-frame { max-width: 260px; margin-bottom: 18px; }
+    #slsite .sl-tgrid .sl-t .sl-frame { width: 100%; max-width: 220px; margin-bottom: 18px; }
+    #slsite .sl-sub3 { font-size: 28px; margin-top: 36px; }
+  }
+
+  /* click-to-load video */
+  #slsite .sl-ytp { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; padding: 0; background: #000; cursor: pointer; display: block; }
+  #slsite .sl-ytp img { width: 100%; height: 100%; object-fit: cover; display: block; max-width: none; }
+  #slsite .sl-ytp span { position: absolute; left: 50%; top: 50%; width: 68px; height: 68px; margin: -34px 0 0 -34px; border-radius: 50%; background: var(--gold); }
+  #slsite .sl-ytp span::after { content: ""; position: absolute; left: 27px; top: 20px; border-style: solid; border-width: 14px 0 14px 22px; border-color: transparent transparent transparent var(--navy); }
+  #slsite .sl-ytp:focus-visible { outline: 3px solid var(--gold); outline-offset: -3px; }
+
+  #slsite .sl-me { display: block; width: 120px; height: 120px; border-radius: 50%; object-fit: cover; margin-bottom: 18px; border: 3px solid var(--gold); }
+  /* guard against leftover theme or old-page CSS */
+  #slsite .sl-cases { display: block; }
+  #slsite .sl-cases li { width: auto; float: none; }
+  /* phone first screen: headline, proof, button. Supporting copy moves below the button. */
+  @media (max-width: 640px) {
+    #slsite .sl-hero { background: var(--navy); padding: 14px 0 30px; }
+    #slsite .sl-hero .sl-in { display: flex; flex-direction: column; }
+    #slsite .sl-top { order: 0; }
+    #slsite .sl-top .sl-for { display: none; }
+    #slsite .sl-brand { white-space: nowrap; }
+    #slsite .sl-hero h1 { order: 1; margin-top: 20px; font-size: 44px; }
+    #slsite .sl-hero .sl-kick { order: 2; margin-top: 8px; }
+    #slsite .sl-ticket { order: 3; margin-top: 18px; border-top-width: 5px; }
+    #slsite .sl-hero .sl-act { order: 4; margin-top: 16px; }
+    #slsite .sl-hero .sl-sub { order: 5; margin-top: 20px; font-size: 19px; }
+    #slsite .sl-hero .sl-note { text-align: left; }
+    #slsite .sl-ticket > div { padding: 10px 12px 12px; }
+    #slsite .sl-ticket > div:first-child { padding: 10px 12px; }
+    #slsite .sl-ticket > div:first-child .sl-lab { display: none; }
+    #slsite .sl-ticket .sl-name { font-size: 24px; margin-top: 0; }
+    #slsite .sl-ticket .sl-job { font-size: 16px; margin-top: 2px; line-height: 1.3; }
+    #slsite .sl-ticket .sl-lab { font-size: 15px; line-height: 1.2; }
+    #slsite .sl-ticket .sl-n { font-size: 38px; margin-top: 4px; }
+  }
+  /* v7: first screen cut to headline, button and one result. Supporting copy sits under the hero. */
+  #slsite .sl-hero .sl-act { margin-top: 34px; }
+  #slsite .sl-ticket > div:first-child { justify-content: center; }
+  #slsite .sl-ticket .sl-job { color: var(--slate); }
+  #slsite .sl-sub { font-size: 26px; line-height: 1.4; max-width: 820px; margin-top: 44px; color: var(--navy); }
+  #slsite .sl-note { font-size: 19px; color: var(--slate); max-width: 820px; margin-top: 14px; }
+  #slsite .sl-trades { padding-top: 34px; }
+  @media (max-width: 640px) {
+    #slsite .sl-hero .sl-act { margin-top: 16px; }
+    #slsite .sl-ticket { grid-template-columns: 1fr 1fr 1fr; }
+    #slsite .sl-ticket > div:first-child { display: flex; flex-direction: row; justify-content: space-between; align-items: baseline; }
+    #slsite .sl-ticket .sl-job { margin-top: 0; font-size: 17px; }
+    #slsite .sl-ticket .sl-lab { font-size: 17px; }
+    #slsite .sl-sub { font-size: 21px; margin-top: 30px; }
+    #slsite .sl-note { font-size: 18px; margin-top: 12px; }
+    #slsite .sl-trades { padding-top: 24px; }
+  }
+  /* the hero fills the first screen so nothing else crowds it */
+  #slsite .sl-hero { min-height: min(100vh, 940px); min-height: min(100svh, 940px); display: flex; }
+  #slsite .sl-hero > .sl-in { width: 100%; display: flex; flex-direction: column; }
+  #slsite .sl-hero .sl-act { margin-bottom: 52px; }
+  #slsite .sl-hero .sl-ticket { margin-top: auto; }
+  @media (max-width: 640px) {
+    #slsite .sl-hero { min-height: 100vh; min-height: 100svh; padding-bottom: 26px; }
+    #slsite .sl-hero h1 { margin-top: auto; font-size: 52px; padding-top: 24px; }
+    #slsite .sl-hero .sl-kick { font-size: 32px; margin-top: 12px; }
+    #slsite .sl-hero .sl-ticket { margin-top: 30px; }
+    #slsite .sl-hero .sl-act { margin: 18px 0 auto; }
+  }
+  /* team */
+  #slsite .sl-team { padding: 72px 0; }
+  #slsite .sl-duo { display: grid; grid-template-columns: 1fr 1fr; gap: 0 56px; margin-top: 30px; }
+  #slsite .sl-p { display: grid; grid-template-columns: 120px 1fr; gap: 0 26px; align-items: start; padding-top: 26px; border-top: 2px solid var(--navy); }
+  #slsite .sl-p .sl-me { margin-bottom: 0; }
+  #slsite .sl-mono { display: flex; align-items: center; justify-content: center; background: var(--navy); color: var(--gold); font-family: var(--cond); font-weight: 700; font-size: 56px; line-height: 1; }
+  #slsite .sl-pn { font-family: var(--cond); font-weight: 700; font-size: 40px; line-height: 1; }
+  #slsite .sl-pr { font-size: 19px; font-weight: 600; color: var(--slate); margin: 6px 0 12px; }
+  #slsite .sl-p p { font-size: 20px; }
+  @media (max-width: 960px) { #slsite .sl-duo { grid-template-columns: 1fr; gap: 34px; } #slsite .sl-team { padding: 52px 0; } }
+  @media (max-width: 640px) {
+    #slsite .sl-team { padding: 40px 0; }
+    #slsite .sl-p { grid-template-columns: 84px 1fr; gap: 0 16px; padding-top: 20px; }
+    #slsite .sl-p .sl-me { width: 84px; height: 84px; }
+    #slsite .sl-mono { font-size: 40px; }
+    #slsite .sl-pn { font-size: 32px; }
+    #slsite .sl-p p { grid-column: 1 / -1; }
+  }
+  #slsite .sl-team .sl-why2 { color: var(--navy); font-size: 23px; max-width: 34em; }
+  #slsite .sl-mis2 { font-family: var(--cond); font-weight: 700; font-size: 38px; line-height: 1.08; max-width: 22em; margin: 22px 0 8px; padding-left: 20px; border-left: 6px solid var(--gold); }
+  @media (max-width: 640px) { #slsite .sl-mis2 { font-size: 28px; padding-left: 14px; } }
+  @media (max-width: 640px) { #slsite .sl-team .sl-why2 { font-size: 20px; } }
+  /* v18: result strip sits flush on the bottom edge of the navy hero instead of straddling it */
+  @media (min-width: 641px) {
+    #slsite .sl-hero { background: var(--navy); padding-bottom: 0; }
+    #slsite .sl-hero .sl-ticket { border-left: 0; border-right: 0; border-bottom: 0; }
+  }
+  /* top link */
+  #slsite .sl-nav { display: flex; align-items: center; gap: 28px; }
+  #slsite .sl-nav a { color: #fff; font-weight: 600; text-decoration: underline; text-decoration-color: var(--gold); text-decoration-thickness: 2px; text-underline-offset: 6px; padding: 8px 0; white-space: nowrap; }
+  #slsite .sl-nav a:hover { color: var(--gold); }
+  #slsite .sl-team { scroll-margin-top: 12px; }
+  @media (max-width: 640px) { #slsite .sl-nav a { font-size: 17px; } }
+  /* v20: result strip runs the full width of the screen */
+  @media (min-width: 641px) {
+    #slsite .sl-hero .sl-ticket { position: relative; z-index: 0; background: transparent; border-top: 0; }
+    #slsite .sl-hero .sl-ticket::before { content: ""; position: absolute; z-index: -1; top: 0; bottom: 0; left: 50%; width: 100vw; transform: translateX(-50%); background: var(--paper); border-top: 6px solid var(--gold); }
+    #slsite .sl-hero .sl-ticket > div { padding-top: 26px; }
+    #slsite .sl-hero .sl-ticket > div:first-child { padding-left: 0; }
+  }
+  /* v21: separate white menu bar, tighter hero */
+  #slsite .sl-bar { background: var(--paper); border-bottom: 1px solid var(--line); padding: 12px 0; }
+  #slsite .sl-bar .sl-in { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+  #slsite .sl-bar .sl-brand { color: var(--navy); font-weight: 700; font-size: 21px; white-space: nowrap; }
+  #slsite .sl-links { display: flex; align-items: center; gap: 6px; }
+  #slsite .sl-links a { font-size: 18px; font-weight: 600; color: var(--navy); padding: 10px 16px; border-radius: 2px; white-space: nowrap; }
+  #slsite .sl-links a:hover { background: var(--mist); }
+  #slsite .sl-links a.sl-btn { margin-left: 14px; padding: 11px 22px; }
+  #slsite .sl-links a.sl-btn:hover { background: #ffc94f; }
+  #slsite .sl-blk[id] { scroll-margin-top: 8px; }
+  #slsite .sl-tagline { order: 0; font-size: 18px; font-weight: 600; color: var(--fog); }
+  #slsite .sl-hero { min-height: 0; padding-top: 40px; }
+  #slsite .sl-hero h1 { margin-top: 10px; }
+  #slsite .sl-hero .sl-act { margin: 30px 0 44px; }
+  #slsite .sl-hero .sl-ticket { margin-top: 0; }
+  @media (max-width: 960px) { #slsite .sl-links a.sl-wide-only:not(.sl-btn) { display: none; } }
+  @media (max-width: 640px) {
+    #slsite .sl-bar { padding: 8px 0; }
+    #slsite .sl-bar .sl-brand { font-size: 19px; }
+    #slsite .sl-links a.sl-wide-only { display: none; }
+    #slsite .sl-links a { padding: 10px 0 10px 12px; text-decoration: underline; text-decoration-color: var(--gold); text-decoration-thickness: 2px; text-underline-offset: 5px; }
+    #slsite .sl-tagline { display: none; }
+    #slsite .sl-hero { min-height: 0; padding: 22px 0 26px; }
+    #slsite .sl-hero h1 { margin-top: 0; padding-top: 0; font-size: 48px; }
+    #slsite .sl-hero .sl-ticket { margin-top: 20px; }
+    #slsite .sl-hero .sl-act { margin: 16px 0 0; }
+  }
+  /* lead flow diagram */
+  #slsite .sl-flow { grid-column: 1 / -1; background: var(--mist); padding: 34px 36px 38px; }
+  #slsite .sl-flow h3 { font-family: var(--cond); font-weight: 700; font-size: 32px; line-height: 1; margin-bottom: 26px; }
+  #slsite .sl-flow ol { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0 22px; position: relative; }
+  #slsite .sl-flow ol::before { content: ""; position: absolute; left: 36px; right: calc((100% - 88px) / 5 - 36px); top: 36px; height: 2px; background: var(--navy); }
+  #slsite .sl-flow li { position: relative; }
+  #slsite .sl-flow li:not(:last-child)::after { content: ""; position: absolute; top: 30px; right: -17px; width: 10px; height: 10px; border-top: 2px solid var(--navy); border-right: 2px solid var(--navy); transform: rotate(45deg); background: transparent; }
+  #slsite .sl-ic { position: relative; width: 72px; height: 72px; border-radius: 50%; background: var(--paper); border: 2px solid var(--navy); display: flex; align-items: center; justify-content: center; margin-bottom: 16px; }
+  #slsite .sl-ic svg { width: 44px; height: 44px; fill: none; stroke: var(--navy); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+  #slsite .sl-ic svg .g { fill: var(--gold); stroke: var(--navy); }
+  #slsite .sl-ic svg .go { stroke: #c98a00; stroke-width: 3; }
+  #slsite .sl-flow .sl-ft { font-weight: 700; font-size: 20px; line-height: 1.2; margin-bottom: 6px; }
+  #slsite .sl-flow p { font-size: 17px; line-height: 1.4; color: var(--slate); max-width: none; }
+  @media (max-width: 960px) {
+    #slsite .sl-flow { padding: 26px 20px 28px; }
+    #slsite .sl-flow ol { grid-template-columns: 1fr; gap: 22px; }
+    #slsite .sl-flow ol::before { left: 31px; right: auto; top: 20px; bottom: 40px; width: 2px; height: auto; }
+    #slsite .sl-flow li { display: grid; grid-template-columns: 64px 1fr; gap: 0 16px; align-items: start; }
+    #slsite .sl-flow li:not(:last-child)::after { display: none; }
+    #slsite .sl-ic { width: 64px; height: 64px; margin-bottom: 0; }
+    #slsite .sl-ic svg { width: 34px; height: 34px; }
+    #slsite .sl-flow .sl-ft { margin-top: 6px; }
+  }
+  /* section illustrations in the left rail */
+  #slsite .sl-art { margin-top: 30px; }
+  #slsite .sl-art svg { display: block; width: 190px; height: auto; fill: none; stroke: var(--navy); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  #slsite .sl-art svg .g { fill: var(--gold); }
+  #slsite .sl-art svg .go { stroke: #c98a00; stroke-width: 3.500; }
+  @media (max-width: 960px) { #slsite .sl-art { margin-top: 18px; } #slsite .sl-art svg { width: 130px; } }
+  /* phone: trades as a ruled two-column list */
+  @media (max-width: 640px) {
+    #slsite .sl-trades { grid-template-columns: 1fr 1fr; gap: 0 20px; align-items: stretch; padding-top: 22px; font-size: 17px; }
+    #slsite .sl-trades li { border-left: 0; padding: 11px 0; border-top: 1px solid var(--line); display: flex; align-items: center; line-height: 1.25; color: var(--navy); font-weight: 600; }
+    #slsite .sl-trades li:nth-last-child(-n+2) { border-bottom: 1px solid var(--line); }
+  }
+  /* v30: trades as a bulleted list at every width */
+  #slsite .sl-trades { align-items: start; gap: 14px 24px; color: var(--navy); font-weight: 600; }
+  #slsite .sl-trades li { position: relative; display: block; border: 0; padding: 0 0 0 22px; line-height: 1.3; }
+  #slsite .sl-trades li::before { content: ""; position: absolute; left: 0; top: 0.36em; width: 11px; height: 11px; background: var(--gold); border-radius: 2px; }
+  @media (max-width: 640px) {
+    #slsite .sl-trades { gap: 12px 16px; }
+    #slsite .sl-trades li, #slsite .sl-trades li:nth-last-child(-n+2) { border: 0; padding: 0 0 0 20px; display: block; }
+  }
+  /* client logos larger; TRJ's file has wide white margins above and below, so crop them */
+  #slsite .sl-rrow .sl-who img { max-height: 60px; max-width: 170px; margin-bottom: 12px; }
+  #slsite .sl-rrow .sl-who img.sl-trj { width: 160px; height: 102px; max-height: none; max-width: none; object-fit: cover; object-position: 50% 52%; }
+  @media (max-width: 640px) { #slsite .sl-rrow .sl-who img.sl-trj { width: 140px; height: 90px; } }
+  /* v32: blocks carried over from the Pacific Coast case study */
+  #slsite .sl-roi { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 28px; border-top: 2px solid var(--navy); padding-top: 22px; margin-top: 30px; }
+  #slsite .sl-roi .sl-n { font-family: var(--cond); font-weight: 700; font-size: 46px; line-height: 0.95; }
+  #slsite .sl-roi .sl-l { font-size: 18px; color: var(--slate); line-height: 1.35; margin-top: 6px; }
+  #slsite .sl-stackg { display: grid; grid-template-columns: 1fr 1fr; gap: 0; border: 1px solid var(--line); }
+  #slsite .sl-stackg > div { padding: 26px 30px 24px; border-top: 1px solid var(--line); }
+  #slsite .sl-stackg > div:nth-child(-n+2) { border-top: 0; }
+  #slsite .sl-stackg > div:nth-child(odd) { border-right: 1px solid var(--line); }
+  #slsite .sl-stackg h3 { font-family: var(--cond); font-weight: 700; font-size: 30px; line-height: 1; margin-bottom: 10px; }
+  #slsite .sl-stackg li { position: relative; padding: 9px 0 9px 30px; border-top: 1px solid var(--line); font-size: 19px; line-height: 1.4; }
+  #slsite .sl-stackg li::before { content: "\2713"; position: absolute; left: 2px; top: 9px; color: #c98a00; font-weight: 700; font-size: 19px; }
+  #slsite .sl-stackg > div.sl-dark { background: var(--navy); color: #fff; }
+  #slsite .sl-stackg > div.sl-dark li { border-top-color: #3d4a6b; }
+  #slsite .sl-stackg > div.sl-dark li::before { color: var(--gold); }
+  #slsite .sl-faqs details { border-top: 1px solid var(--line); }
+  #slsite .sl-faqs details:first-child { border-top: 2px solid var(--navy); }
+  #slsite .sl-faqs details:last-child { border-bottom: 1px solid var(--line); }
+  #slsite .sl-faqs summary { cursor: pointer; list-style: none; position: relative; padding: 20px 44px 20px 0; font-weight: 700; font-size: 22px; line-height: 1.3; }
+  #slsite .sl-faqs summary::-webkit-details-marker { display: none; }
+  #slsite .sl-faqs summary::after { content: "+"; position: absolute; right: 6px; top: 14px; font-family: var(--cond); font-size: 34px; color: #c98a00; }
+  #slsite .sl-faqs details[open] summary::after { content: "\2212"; }
+  #slsite .sl-faqs summary:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+  #slsite .sl-faqs details p { padding: 0 0 22px; color: var(--slate); max-width: 62ch; }
+  @media (max-width: 640px) {
+    #slsite .sl-roi { grid-template-columns: 1fr; gap: 18px; }
+    #slsite .sl-stackg { grid-template-columns: 1fr; }
+    #slsite .sl-stackg > div { border-right: 0 !important; padding: 22px 20px; }
+    #slsite .sl-stackg > div:nth-child(2) { border-top: 1px solid var(--line); }
+    #slsite .sl-faqs summary { font-size: 20px; }
+  }
+  #slsite .sl-blk .sl-roi + p.sl-fine { margin-top: 22px; }
+
+  /* v33: one JCS block, stats live in the navy band */
+  #slsite .sl-hero { background: var(--navy); padding-bottom: 40px; }
+  #slsite .sl-case .sl-ticket { margin: 6px 0 28px; }
+  @media (max-width: 1100px) { #slsite .sl-hero { background: var(--navy); padding-bottom: 48px; } }
+  @media (max-width: 640px) { #slsite .sl-hero { padding-bottom: 36px; } #slsite .sl-case .sl-ticket { margin: 4px 0 20px; } }
+</style>
+<style>
+  /* testimonial videos one-pager: page styles on top of the site stylesheet */
+  #slsite .sl-hero h1 { max-width: 900px; }
+  #slsite .sl-hero .sl-kick { max-width: 760px; line-height: 1.05; }
+  #slsite .sl-tv-use { display: grid; grid-template-columns: 1fr 1fr; gap: 0 40px; margin-top: 20px; }
+  #slsite .sl-tv-use li { padding: 20px 0; border-top: 1px solid var(--line); }
+  #slsite .sl-tv-use li:nth-child(-n+2) { border-top: 2px solid var(--navy); }
+  #slsite .sl-tv-use li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  #slsite .sl-tv-use h3 { font-weight: 700; font-size: 24px; line-height: 1.25; margin-bottom: 6px; }
+  #slsite .sl-tv-use p { font-size: 19px; color: var(--slate); }
+  #slsite .sl-tv-done { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 28px; border-top: 2px solid var(--navy); }
+  #slsite .sl-tv-done li { padding: 22px 0 6px 18px; position: relative; }
+  #slsite .sl-tv-done li::before { content: ""; position: absolute; left: 0; top: 30px; width: 11px; height: 11px; background: var(--gold); border-radius: 2px; }
+  #slsite .sl-tv-done .sl-n { font-family: var(--cond); font-weight: 700; font-size: 32px; line-height: 1.05; }
+  #slsite .sl-tv-done .sl-l { font-size: 18px; color: var(--slate); line-height: 1.35; margin-top: 6px; }
+  #slsite .sl-tv-where { margin-top: 26px; padding-top: 18px; border-top: 1px solid var(--line); }
+  #slsite .sl-links a.sl-here { text-decoration: underline; text-decoration-color: var(--gold); text-decoration-thickness: 2px; text-underline-offset: 6px; }
+  @media (max-width: 1180px) { #slsite .sl-links a.sl-tv-nav { display: none; } }
+  @media (max-width: 640px) {
+    #slsite .sl-hero .sl-kick { font-size: 30px; }
+    #slsite .sl-tv-use { grid-template-columns: 1fr; }
+    #slsite .sl-tv-use li:nth-child(2) { border-top: 1px solid var(--line); }
+    #slsite .sl-tv-done { grid-template-columns: 1fr; }
+    #slsite .sl-tv-done li { padding: 16px 0 16px 20px; border-top: 1px solid var(--line); }
+    #slsite .sl-tv-done li::before { top: 24px; }
+    #slsite .sl-tv-done li:first-child { border-top: 0; }
+    #slsite .sl-tv-done .sl-n { font-size: 28px; }
+  }
+</style>
+</head>
+<body>
+<div id="slsite">
+
+  <!-- ============ MENU BAR (same as the homepage; links go back to the homepage sections) ============ -->
+  <div class="sl-bar">
+    <div class="sl-in">
+      <a class="sl-brand" href="/"><span class="sl-mark">SL</span>Spotlight Locally</a>
+      <div class="sl-links">
+        <a class="sl-wide-only" href="/#results">Results</a>
+        <a class="sl-wide-only" href="/#how">How It Works</a>
+        <a class="sl-wide-only sl-tv-nav sl-here" href="#slsite" aria-current="page">Testimonial Videos</a>
+        <a href="/#team">Our Team</a>
+        <a href="/blog">Blog</a>
+        <a class="sl-btn sl-sm sl-wide-only" href="#book">Book a Call</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ HERO ============ -->
+  <div class="sl-hero">
+    <div class="sl-in">
+      <p class="sl-tagline">Testimonial Videos for Home Service Contractors</p>
+      <h1>95% of businesses don't have testimonial videos.</h1>
+      <p class="sl-kick">Just having one puts you in the top 5% instantly.</p>
+      <div class="sl-act">
+        <a class="sl-btn" href="#book">Book a Video Strategy Call</a>
+      </div>
+    </div>
+  </div>
+  <div class="sl-in">
+    <p class="sl-sub">Our videographer comes out and films your happy customers in person. We edit their stories into short testimonial videos that also show the project before and after.</p>
+    <p class="sl-note">You pick the customers. We do the filming and the editing.</p>
+  </div>
+
+  <div class="sl-in">
+
+    <!-- ============ WHY ============ -->
+    <div class="sl-blk sl-first" id="why">
+      <div>
+        <div class="sl-pre">Why testimonial videos</div>
+        <h2>Homeowners trust other homeowners</h2>
+        <p class="sl-lead">You can tell people your work is good. It means more when your customer says it.</p>
+        <div class="sl-art"><svg viewBox="0 0 190 96" role="img" aria-label="A customer on video"><rect x="4" y="4" width="120" height="88" rx="6"/><circle cx="64" cy="38" r="14"/><path d="M38 82c0-16 12-24 26-24s26 8 26 24"/><rect class="g" x="136" y="10" width="50" height="34" rx="6"/><path d="M148 44l-6 12 18-12"/></svg></div>
+      </div>
+      <div>
+        <ul class="sl-why">
+          <li>
+            <div class="sl-tag">A real customer</div>
+            <h3>They see and hear someone who hired you</h3>
+            <p>A homeowner who is thinking about calling you gets to watch one of your happy customers tell the story.</p>
+          </li>
+          <li>
+            <div class="sl-tag">The work itself</div>
+            <h3>The project, before and after</h3>
+            <p>Each video also features footage of the project before and after. The homeowner hears about the work and sees it too.</p>
+          </li>
+          <li class="sl-wide">
+            <div class="sl-tag">New videos matter</div>
+            <h3>Recent testimonials are trusted most</h3>
+            <p>A video from a recent project shows homeowners the kind of work you are doing now.</p>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- ============ HOW IT WORKS ============ -->
+    <div class="sl-blk" id="how">
+      <div>
+        <div class="sl-pre">How it works</div>
+        <h2>Three simple steps</h2>
+        <p class="sl-lead">You pick the customers. We film and edit.</p>
+        <div class="sl-art"><svg viewBox="0 0 190 96" role="img" aria-label="A video camera"><rect x="4" y="22" width="112" height="66" rx="6"/><path class="g" d="M116 44l40-20v62l-40-20z"/><circle cx="34" cy="12" r="8"/><circle cx="74" cy="12" r="8"/><path d="M22 72h40"/></svg></div>
+      </div>
+      <div>
+        <ol class="sl-steps">
+          <li>
+            <div class="sl-sn">1</div>
+            <div><div class="sl-tag">Your part</div><h3>You pick your happy customers</h3></div>
+            <p>Think of the customers who love the work you did for them. Tell us who they are.</p>
+          </li>
+          <li>
+            <div class="sl-sn">2</div>
+            <div><div class="sl-tag">Filmed in person</div><h3>Our videographer films them</h3></div>
+            <p>Our videographer comes out and films your customers in person. They tell the story of the project.</p>
+          </li>
+          <li>
+            <div class="sl-sn">3</div>
+            <div><div class="sl-tag">Edited for you</div><h3>You get short testimonial videos</h3></div>
+            <p>We edit their stories into short testimonial videos. Each one also features footage of the project before and after.</p>
+          </li>
+        </ol>
+        <div class="sl-go2"><a class="sl-btn" href="#book">Book a Video Strategy Call</a><span>One video puts you in the top 5%.</span></div>
+      </div>
+    </div>
+
+    <!-- ============ WHAT YOU GET / WHERE TO USE ============ -->
+    <div class="sl-blk" id="use">
+      <div>
+        <div class="sl-pre">What you get</div>
+        <h2>Videos you can use everywhere</h2>
+        <p class="sl-lead">Put them on your website and your social pages. Run them as ads.</p>
+        <div class="sl-art"><svg viewBox="0 0 190 96" role="img" aria-label="A video on a phone and a screen"><rect x="4" y="10" width="112" height="70" rx="6"/><path d="M40 92h40M60 80v12"/><path class="g" d="M50 32v26l24-13z"/><rect x="134" y="14" width="50" height="78" rx="8"/><path d="M152 82h14"/></svg></div>
+      </div>
+      <div>
+        <div class="sl-get">
+          <div class="sl-lab">What you get</div>
+          <div class="sl-big">Their story. Your project, before and after.</div>
+          <p>Short testimonial videos of your happy customers. Filmed in person by our videographer. Edited by us, with footage of the project before and after.</p>
+        </div>
+        <h3 class="sl-sub3">Where to use them</h3>
+        <ul class="sl-tv-use">
+          <li>
+            <h3>Your website</h3>
+            <p>Homeowners who visit your site can watch a real customer talk about a real project.</p>
+          </li>
+          <li>
+            <h3>Your TikTok and Facebook pages</h3>
+            <p>These videos give you something new to post.</p>
+          </li>
+          <li>
+            <h3>Your ads</h3>
+            <p>Our testimonial format is designed to work in advertising. You can run the same videos as ads.</p>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- ============ WHO WE'VE DONE IT FOR ============ -->
+    <div class="sl-blk" id="done">
+      <div>
+        <div class="sl-pre">Who we've filmed for</div>
+        <h2>Already recorded for three kinds of contractors</h2>
+      </div>
+      <div>
+        <ul class="sl-tv-done">
+          <li><div class="sl-n">A remodeling company</div></li>
+          <li><div class="sl-n">A wood refinishing company</div></li>
+          <li><div class="sl-n">A kitchen remodeling company</div></li>
+        </ul>
+        <p class="sl-tv-where">Spotlight Locally is based in Bellevue, WA. We work with home service contractors.</p>
+      </div>
+    </div>
+
+    <!-- ============ FAQ ============ -->
+    <div class="sl-blk" id="faq">
+      <div>
+        <div class="sl-pre">Questions</div>
+        <h2>What owners ask us</h2>
+      </div>
+      <div class="sl-faqs">
+        <details><summary>What do I need to do?</summary><p>Pick your happy customers. Our videographer does the filming and we do the editing.</p></details>
+        <details><summary>Where are the videos filmed?</summary><p>In person. Our videographer comes out and films your customers. The videos also feature footage of the project before and after.</p></details>
+        <details><summary>Where can I use the videos?</summary><p>On your website, on your TikTok and Facebook pages, and in your ads. Our testimonial format is designed to work in advertising.</p></details>
+        <details><summary>Is one video enough to start?</summary><p>Yes. 95% of businesses don't have testimonial videos, so a single one puts you in the top 5% instantly. Recent testimonials are trusted most, so new videos keep helping.</p></details>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ FINAL CTA (same calendar as site v37) ============ -->
+  <div class="sl-cta" id="book">
+    <div class="sl-in">
+      <div class="sl-pre">Next step</div>
+      <h2>Book your Video Strategy Call.</h2>
+      <p class="sl-kick">30 minutes. Get your first testimonial video started.</p>
+      <p class="sl-say">Grab a time below. Tell us about your happy customers and we'll show you what testimonial videos would look like for your business.</p>
+      <div class="sl-cal">
+        <iframe src="https://go.spotlightlocally.com/widget/booking/BcY86EmOLEwe1faurJzx" allow="payment" style="width:100%;border:none;overflow:hidden;min-height:1150px" scrolling="no" id="BcY86EmOLEwe1faurJzx_1790216403669" title="Book a Video Strategy Call"></iframe>
+      </div>
+      <script src="https://go.spotlightlocally.com/js/form_embed.js" type="text/javascript"></script>
+    </div>
+  </div>
+
+  <div class="sl-foot">
+    <div class="sl-in">
+      <div class="sl-id"><img src="https://assets.cdn.filesafe.space/ThhrZ9x7zKN4wDXIJi6X/media/6a9c8b8bff1a50b732266090.png" alt="Spotlight Locally logo" width="56" height="56">Spotlight Locally</div>
+      <div class="sl-g">
+        <a href="mailto:hello@spotlightlocally.com">hello@spotlightlocally.com</a>
+        <a href="https://youtube.com/@spotlightlocally" target="_blank" rel="noopener">youtube.com/@spotlightlocally</a>
+        <a href="/blog">Blog: contractor marketing guides</a>
+      </div>
+    </div>
+  </div>
+
+</div>

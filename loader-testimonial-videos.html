@@ -1,0 +1,25 @@
+<!-- Spotlight Locally Testimonial Videos page loader (GHL page /testimonial-videos). Paste this into the GHL custom code block (replacing the old site code).
+     It loads the live site from https://benjx1234.github.io/sl-website/testimonial-videos.html (repo benjx1234/sl-website). -->
+<div id="sl-root" style="min-height:100vh"></div>
+<script>
+(function(){
+  var root = document.getElementById('sl-root');
+  fetch('https://benjx1234.github.io/sl-website/testimonial-videos.html?v=' + Date.now(), {cache: 'no-store'})
+    .then(function(r){ if (!r.ok) throw new Error(r.status); return r.text(); })
+    .then(function(html){
+      root.innerHTML = html;
+      root.style.minHeight = '';
+      var olds = root.querySelectorAll('script');
+      for (var i = 0; i < olds.length; i++) {
+        var o = olds[i], n = document.createElement('script');
+        for (var j = 0; j < o.attributes.length; j++) n.setAttribute(o.attributes[j].name, o.attributes[j].value);
+        n.text = o.text;
+        o.parentNode.replaceChild(n, o);
+      }
+      if (location.hash) { var t = document.getElementById(location.hash.slice(1)); if (t) t.scrollIntoView(); }
+    })
+    .catch(function(){
+      root.innerHTML = '<div style="font-family:sans-serif;max-width:640px;margin:80px auto;padding:0 16px;text-align:center"><h1>Spotlight Locally</h1><p>Video ads for home service contractors. 10 exclusive, qualified leads in 21 days, guaranteed.</p><p><a href="mailto:hello@spotlightlocally.com">hello@spotlightlocally.com</a></p></div>';
+    });
+})();
+</script>
