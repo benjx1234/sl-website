@@ -1,4 +1,4 @@
-<!-- Spotlight Locally: Testimonial Videos page v1, approved by Ben 2026-12-15 ("page looks good publish it"). Copy by Fable. Loaded into the GHL page /testimonial-videos by loader-testimonial-videos.html. -->
+<!-- Spotlight Locally: Testimonial Videos page v2, approved by Ben 2026-12-15 ("yes"). Adds the three testimonial clients (JD General Construction, Holowchuk Wood Services, Eastside Kitchen & Bath) with logos. Copy by Fable. Loaded into GHL page /testimonial-videos by loader-testimonial-videos.html. -->
 <script>
 (function(){
   document.title = "Testimonial Videos for Home Service Contractors | Spotlight Locally";
@@ -476,6 +476,13 @@
   #slsite .sl-tv-done .sl-l { font-size: 18px; color: var(--slate); line-height: 1.35; margin-top: 6px; }
   #slsite .sl-tv-where { margin-top: 26px; padding-top: 18px; border-top: 1px solid var(--line); }
   #slsite .sl-links a.sl-here { text-decoration: underline; text-decoration-color: var(--gold); text-decoration-thickness: 2px; text-underline-offset: 6px; }
+  /* v2: client logos with name and trade */
+  #slsite .sl-tv-logos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 32px; border-top: 2px solid var(--navy); padding-top: 26px; }
+  #slsite .sl-tv-logos .sl-lg { height: 84px; display: flex; align-items: center; }
+  #slsite .sl-tv-logos img { display: block; width: auto; height: auto; max-width: 100%; max-height: 64px; }
+  #slsite .sl-tv-logos img.sl-tall { max-height: 84px; }
+  #slsite .sl-tv-logos .sl-cn { font-weight: 700; font-size: 21px; line-height: 1.25; margin-top: 14px; }
+  #slsite .sl-tv-logos .sl-ct { font-size: 18px; color: var(--slate); line-height: 1.35; margin-top: 2px; }
   @media (max-width: 1180px) { #slsite .sl-links a.sl-tv-nav { display: none; } }
   @media (max-width: 640px) {
     #slsite .sl-hero .sl-kick { font-size: 30px; }
@@ -486,6 +493,13 @@
     #slsite .sl-tv-done li::before { top: 24px; }
     #slsite .sl-tv-done li:first-child { border-top: 0; }
     #slsite .sl-tv-done .sl-n { font-size: 28px; }
+    #slsite .sl-tv-logos { grid-template-columns: 1fr; padding-top: 0; }
+    #slsite .sl-tv-logos li { display: grid; grid-template-columns: 132px 1fr; gap: 0 18px; align-items: center; padding: 18px 0; border-top: 1px solid var(--line); }
+    #slsite .sl-tv-logos li:first-child { border-top: 0; }
+    #slsite .sl-tv-logos .sl-lg { height: 72px; grid-row: span 2; justify-content: center; }
+    #slsite .sl-tv-logos img, #slsite .sl-tv-logos img.sl-tall { max-height: 72px; }
+    #slsite .sl-tv-logos .sl-cn { font-size: 20px; margin-top: 0; align-self: end; }
+    #slsite .sl-tv-logos .sl-ct { align-self: start; }
   }
 </style>
 </head>
@@ -619,14 +633,26 @@
     <!-- ============ WHO WE'VE DONE IT FOR ============ -->
     <div class="sl-blk" id="done">
       <div>
-        <div class="sl-pre">Who we've filmed for</div>
-        <h2>Already recorded for three kinds of contractors</h2>
+        <div class="sl-pre">Who we work with</div>
+        <h2>Three contractors trust us with their testimonial videos</h2>
       </div>
       <div>
-        <ul class="sl-tv-done">
-          <li><div class="sl-n">A remodeling company</div></li>
-          <li><div class="sl-n">A wood refinishing company</div></li>
-          <li><div class="sl-n">A kitchen remodeling company</div></li>
+        <ul class="sl-tv-logos">
+          <li>
+            <div class="sl-lg"><img src="https://benjx1234.github.io/sl-website/img/clients/jd.png" alt="JD General Construction logo" width="400" height="113" loading="lazy"></div>
+            <div class="sl-cn">JD General Construction</div>
+            <div class="sl-ct">Remodeling</div>
+          </li>
+          <li>
+            <div class="sl-lg"><img class="sl-tall" src="https://benjx1234.github.io/sl-website/img/clients/holowchuk.png" alt="Holowchuk Wood Services logo" width="400" height="229" loading="lazy"></div>
+            <div class="sl-cn">Holowchuk Wood Services</div>
+            <div class="sl-ct">Wood refinishing</div>
+          </li>
+          <li>
+            <div class="sl-lg"><img src="https://benjx1234.github.io/sl-website/img/clients/ekb.png" alt="Eastside Kitchen &amp; Bath logo" width="400" height="125" loading="lazy"></div>
+            <div class="sl-cn">Eastside Kitchen &amp; Bath</div>
+            <div class="sl-ct">Kitchen remodeling</div>
+          </li>
         </ul>
         <p class="sl-tv-where">Spotlight Locally is based in Bellevue, WA. We work with home service contractors.</p>
       </div>
